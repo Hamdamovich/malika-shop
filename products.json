@@ -1470,6 +1470,7 @@
     },
     {
       "id": "p101",
+      "desc": "",
       "name": "Kitob\"Букварь\" (Н.С.Жукова)",
       "unit": "dona",
       "color": "#EEF2F7",
@@ -1480,7 +1481,8 @@
         "images/p101_1796983428833.jpg"
       ],
       "category": "c1794831359486",
-      "available": true
+      "available": true,
+      "old_price": 0
     },
     {
       "id": "p102",
@@ -1522,13 +1524,13 @@
       "color": "#EEF2F7",
       "emoji": "📦",
       "image": "images/p104_1796991130489.jpg",
-      "price": 15000,
+      "price": 40000,
       "images": [
         "images/p104_1796991130489.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
-      "old_price": 18000
+      "old_price": 45000
     }
   ]
 }
