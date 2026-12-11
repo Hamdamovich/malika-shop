@@ -1497,6 +1497,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p103",
+      "desc": "",
+      "name": "Kitob \"30 шагов к Русскому Языку\" (К. Ш. Гурдиева, Т. В. Коршунова)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p103_1796990748830.jpg",
+      "price": 15000,
+      "images": [
+        "images/p103_1796990748830.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
