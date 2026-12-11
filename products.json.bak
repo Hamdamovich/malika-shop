@@ -1513,6 +1513,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p104",
+      "desc": "",
+      "name": "Kitob \"Rus tilida gapirishni o'rganamiz\" (Saodat Ro'ziyeva)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p104_1796991130489.jpg",
+      "price": 15000,
+      "images": [
+        "images/p104_1796991130489.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 18000
     }
   ]
 }
