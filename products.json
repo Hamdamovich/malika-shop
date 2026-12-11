@@ -1,8 +1,6 @@
 {
   "shop": {
     "name": "Malika Print",
-    "subtitle": "Kanselyariya mahsulotlari",
-    "phone": "+998 77 415 72 78",
     "hours": {
       "days": [
         1,
@@ -12,9 +10,11 @@
         5,
         6
       ],
-      "open": "09:00",
+      "open": "08:00",
       "close": "23:00"
-    }
+    },
+    "phone": "+998 77 415 72 78",
+    "subtitle": "Kanselyariya mahsulotlari"
   },
   "categories": [
     {
@@ -57,1388 +57,1430 @@
     {
       "id": "p1",
       "name": "Daftar 12 varoqli yozuv \"Zahriddin Muhammad Bobur\"",
-      "category": "daftar",
-      "price": 1000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p1_1794824251419.jpg",
+      "price": 1000,
       "images": [
         "images/p1_1794824251419.jpg",
         "images/p1_1794824251896.jpg"
       ],
-      "image": "images/p1_1794824251419.jpg",
-      "color": "#EEF2F7"
+      "category": "daftar",
+      "available": true
     },
     {
       "id": "p2",
       "name": "Daftar 12 varoqli  katak \"Abu Rayhon Beruniy\"",
-      "category": "daftar",
-      "price": 1000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p2_1794824309167.jpg",
+      "price": 1000,
       "images": [
         "images/p2_1794824309167.jpg",
         "images/p2_1794824309632.jpg"
       ],
-      "image": "images/p2_1794824309167.jpg",
-      "color": "#EEF2F7"
+      "category": "daftar",
+      "available": true
     },
     {
       "id": "p3",
       "name": "Daftar 12 varoqli mayda yozuv \"G'afur G'ulom\" 1-2sinflar uchun",
-      "category": "daftar",
-      "price": 1000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p3_1794824382744.jpg",
+      "price": 1000,
       "images": [
         "images/p3_1794824382744.jpg",
         "images/p3_1794824382864.jpg"
       ],
-      "image": "images/p3_1794824382744.jpg",
-      "color": "#EEF2F7"
+      "category": "daftar",
+      "available": true
     },
     {
       "id": "p4",
       "name": "Daftar 12 varoqli katak \"Abu Rayhon Beruniy\"",
-      "category": "daftar",
-      "price": 1500,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p4_1794826093221.jpg",
+      "price": 1500,
       "images": [
         "images/p4_1794826093221.jpg",
         "images/p4_1794826093311.jpg"
       ],
-      "image": "images/p4_1794826093221.jpg",
-      "color": "#EEF2F7"
+      "category": "daftar",
+      "available": true
     },
     {
       "id": "p5",
       "name": "Daftar 12 varoqli mayda yozuv \"Said Ahmad\" 1-2 sinflar uchun",
-      "category": "daftar",
-      "price": 1500,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p5_1794826147097.jpg",
+      "price": 1500,
       "images": [
         "images/p5_1794826147097.jpg",
         "images/p5_1794826147212.jpg"
       ],
-      "image": "images/p5_1794826147097.jpg",
-      "color": "#EEF2F7"
+      "category": "daftar",
+      "available": true
     },
     {
       "id": "p6",
       "name": "Daftar 12 varoqli yozuv \"Zahriddin Muhammad Bobur\"",
-      "category": "daftar",
-      "price": 1500,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p6_1794826187885.jpg",
+      "price": 1500,
       "images": [
         "images/p6_1794826187885.jpg",
         "images/p6_1794826187972.jpg"
       ],
-      "image": "images/p6_1794826187885.jpg",
-      "color": "#EEF2F7"
+      "category": "daftar",
+      "available": true
     },
     {
       "id": "p7",
       "name": "Daftar 24 varoqli yozuv/katak (Turli muqovalik)",
-      "category": "daftar",
-      "price": 2000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p7_1794826749087.jpg",
+      "price": 2000,
       "images": [
         "images/p7_1794826749087.jpg",
         "images/p7_1794826749180.jpg",
         "images/p7_1794826749275.jpg"
       ],
-      "image": "images/p7_1794826749087.jpg",
-      "color": "#EEF2F7"
+      "category": "daftar",
+      "available": true
     },
     {
       "id": "p8",
       "name": "Daftar 36 varoqli yozuv/katak (Turli muqovalik)",
-      "category": "daftar",
-      "price": 2500,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p8_1794827713111.jpg",
+      "price": 2500,
       "images": [
         "images/p8_1794827713111.jpg",
         "images/p8_1794827713577.jpg",
         "images/p8_1794827713666.jpg"
       ],
-      "image": "images/p8_1794827713111.jpg",
-      "color": "#EEF2F7"
+      "category": "daftar",
+      "available": true
     },
     {
       "id": "p9",
       "name": "Daftar 48 varoqli yozuv/katak (Turli muqovalik)",
-      "category": "daftar",
-      "price": 3000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p9_1794827955637.jpg",
+      "price": 3000,
       "images": [
         "images/p9_1794827955637.jpg",
         "images/p9_1794827955731.jpg",
         "images/p9_1794827955827.jpg"
       ],
-      "image": "images/p9_1794827955637.jpg",
-      "color": "#EEF2F7"
+      "category": "daftar",
+      "available": true
     },
     {
       "id": "p10",
       "name": "Daftar 96 varoqli yozuv/katak (Turli muqovalik)",
-      "category": "daftar",
-      "price": 5000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p10_1794830752448.jpg",
+      "price": 5000,
       "images": [
         "images/p10_1794830752448.jpg",
         "images/p10_1794830752539.jpg",
         "images/p10_1794830752631.jpg"
       ],
-      "image": "images/p10_1794830752448.jpg",
-      "color": "#EEF2F7"
+      "category": "daftar",
+      "available": true
     },
     {
       "id": "p11",
       "name": "Kitob \"Tushda kechgan umrlar\" (O'tkir Hoshimov)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p11_1794890976453.jpg",
+      "price": 25000,
       "images": [
         "images/p11_1794890976453.jpg"
       ],
-      "image": "images/p11_1794890976453.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p12",
       "name": "Kitob \"Dunyoning ishlari\" (O'tkir Hoshimov)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p12_1794891022005.jpg",
+      "price": 25000,
       "images": [
         "images/p12_1794891022005.jpg"
       ],
-      "image": "images/p12_1794891022005.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p13",
       "name": "Kitob \"Nur borki soya bor\" (O'tkir Hoshimov)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p13_1794891079964.jpg",
+      "price": 25000,
       "images": [
         "images/p13_1794891079964.jpg"
       ],
-      "image": "images/p13_1794891079964.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p14",
       "name": "Kitob \"Tushda kechgan umrlar\" (O'tkir Hoshimov)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p14_1794891127244.jpg",
+      "price": 25000,
       "images": [
         "images/p14_1794891127244.jpg"
       ],
-      "image": "images/p14_1794891127244.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p15",
       "name": "Kitob \"Ikki karra ikki besh\" (O'tkir Hoshimov)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p15_1794891190497.jpg",
+      "price": 25000,
       "images": [
         "images/p15_1794891190497.jpg"
       ],
-      "image": "images/p15_1794891190497.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p16",
       "name": "Kitob \"Ikki eshik orasi\" (O'tkir Hoshimov)",
-      "category": "c1794831359486",
-      "price": 30000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p16_1794891349753.jpg",
+      "price": 30000,
       "images": [
         "images/p16_1794891349753.jpg"
       ],
-      "image": "images/p16_1794891349753.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p17",
       "name": "Kitob \"Sen bir men o'zga olam\" (Feya Moran)",
-      "category": "c1794831359486",
-      "price": 60000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p17_1795503316444.jpg",
+      "price": 60000,
       "images": [
         "images/p17_1795503316444.jpg"
       ],
-      "image": "images/p17_1795503316444.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p18",
       "name": "Kitob \"Ko'rlik\" (Joze Saramago)",
-      "category": "c1794831359486",
-      "price": 40000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p18_1795503479895.jpg",
+      "price": 40000,
       "images": [
         "images/p18_1795503479895.jpg"
       ],
-      "image": "images/p18_1795503479895.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p19",
       "name": "Kitob \"Atom odatlar\" (Jeyms Klir)",
-      "category": "c1794831359486",
-      "price": 50000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p19_1795503589253.jpg",
+      "price": 50000,
       "images": [
         "images/p19_1795503589253.jpg"
       ],
-      "image": "images/p19_1795503589253.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p20",
       "name": "Kitob \"Sardogarlar Ustozi\" (Axadquli Xolmuhammad o'g'li)",
-      "category": "c1794831359486",
-      "price": 30000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p20_1795503711230.jpg",
+      "price": 30000,
       "images": [
         "images/p20_1795503711230.jpg"
       ],
-      "image": "images/p20_1795503711230.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p21",
       "name": "Kitob \"Iste'dodli insonlar mamlakatning bebaho boyligidir\" Li Kuan Yu ximatlari (M.A.Raxmatov, B.Z.Zaripov)",
-      "category": "c1794831359486",
-      "price": 50000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p21_1795503922995.jpg",
+      "price": 50000,
       "images": [
         "images/p21_1795503922995.jpg"
       ],
-      "image": "images/p21_1795503922995.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p22",
       "name": "Kitob \"Qulog'im senda, qizim!\" (Abdulloh Muhammad Abdulmu'ti)",
-      "category": "c1794831359486",
-      "price": 90000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p22_1795504111449.jpg",
+      "price": 90000,
       "images": [
         "images/p22_1795504111449.jpg"
       ],
-      "image": "images/p22_1795504111449.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p23",
       "name": "Kitob \"Binafsha shu'lasi II\" (Usoma Muslim)",
-      "category": "c1794831359486",
-      "price": 120000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p23_1795504329073.jpg",
+      "price": 120000,
       "images": [
         "images/p23_1795504329073.jpg"
       ],
-      "image": "images/p23_1795504329073.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p24",
       "name": "Kitob \"Binafsha shu'lasi\" (Usoma Muslim)",
-      "category": "c1794831359486",
-      "price": 90000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p24_1795504474045.jpg",
+      "price": 90000,
       "images": [
         "images/p24_1795504474045.jpg"
       ],
-      "image": "images/p24_1795504474045.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p25",
       "name": "Kitob \"Baxtga yo'llanma\" (Abu Nasr Forobiy)",
-      "category": "c1794831359486",
-      "price": 80000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p25_1795504597645.jpg",
+      "price": 80000,
       "images": [
         "images/p25_1795504597645.jpg"
       ],
-      "image": "images/p25_1795504597645.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p26",
       "name": "Kitob \"Bolakay, Ko'rsichqon, Tulki va Tulpor\" (Charli Makkizi)",
-      "category": "c1794831359486",
-      "price": 120000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p26_1795504754093.jpg",
+      "price": 120000,
       "images": [
         "images/p26_1795504754093.jpg"
       ],
-      "image": "images/p26_1795504754093.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p27",
       "name": "Kitob \"Qaysar\" (Mustaqim Jiva)",
-      "category": "c1794831359486",
-      "price": 100000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p27_1795504883337.jpg",
+      "price": 100000,
       "images": [
         "images/p27_1795504883337.jpg"
       ],
-      "image": "images/p27_1795504883337.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p28",
       "name": "Kitob \"Yashamoq\" (Yuy Xua)",
-      "category": "c1794831359486",
-      "price": 60000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p28_1795505104743.jpg",
+      "price": 60000,
       "images": [
         "images/p28_1795505104743.jpg"
       ],
-      "image": "images/p28_1795505104743.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p29",
       "name": "Kitob \"1500 yillik Mahbuslar\" (Xoshim Abdulloh)",
-      "category": "c1794831359486",
-      "price": 110000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p29_1795506408010.jpg",
+      "price": 110000,
       "images": [
         "images/p29_1795506408010.jpg"
       ],
-      "image": "images/p29_1795506408010.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p30",
       "name": "Kitob \"Fotimaning bolasi\" (Josim Al-Umron)",
-      "category": "c1794831359486",
-      "price": 60000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p30_1795506869431.jpg",
+      "price": 60000,
       "images": [
         "images/p30_1795506869431.jpg"
       ],
-      "image": "images/p30_1795506869431.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p31",
       "name": "Kitob \"Yusufning qizi\" (Josim Al-Umron)",
-      "category": "c1794831359486",
-      "price": 100000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p31_1795507249197.jpg",
+      "price": 100000,
       "images": [
         "images/p31_1795507249197.jpg"
       ],
-      "image": "images/p31_1795507249197.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p32",
       "name": "Kitob \"Ko'zlaringni xaromdan saqla\" (Marve O'zjan)",
-      "category": "c1794831359486",
-      "price": 110000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p32_1795507438183.jpg",
+      "price": 110000,
       "images": [
         "images/p32_1795507438183.jpg"
       ],
-      "image": "images/p32_1795507438183.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p33",
       "name": "Kitob \"Sohilsiz dengiz\" (Axmad Muhammad Tursun)",
-      "category": "c1794831359486",
-      "price": 65000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p33_1795507591733.jpg",
+      "price": 65000,
       "images": [
         "images/p33_1795507591733.jpg"
       ],
-      "image": "images/p33_1795507591733.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p34",
       "name": "Kitob/Kodeks \"O'zbekiston Respublikasining Ma'muriy javobgarlik to'g'risidagi Kodeksi\"",
-      "category": "c1795507952326",
-      "price": 160000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p34_1795508186318.jpg",
+      "price": 160000,
       "images": [
         "images/p34_1795508186318.jpg"
       ],
-      "image": "images/p34_1795508186318.jpg",
-      "color": "#EEF2F7"
+      "category": "c1795507952326",
+      "available": true
     },
     {
       "id": "p35",
       "name": "Kitob/Kodeks \"O'zbekiston Respublikasining Jinoyat Kodeksi\"",
-      "category": "c1795507952326",
-      "price": 160000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p35_1795508266890.jpg",
+      "price": 160000,
       "images": [
         "images/p35_1795508266890.jpg"
       ],
-      "image": "images/p35_1795508266890.jpg",
-      "color": "#EEF2F7"
+      "category": "c1795507952326",
+      "available": true
     },
     {
       "id": "p36",
       "name": "Kitob/Kodeks \"O'zbekiston Respublikasining Mehnat Kodeksi\"",
-      "category": "c1795507952326",
-      "price": 160000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p36_1795508767512.jpg",
+      "price": 160000,
       "images": [
         "images/p36_1795508767512.jpg"
       ],
-      "image": "images/p36_1795508767512.jpg",
-      "color": "#EEF2F7"
+      "category": "c1795507952326",
+      "available": true
     },
     {
       "id": "p37",
       "name": "Kitob/Kodeks \"O'zbekiston Respublikasining Jinoyat-Protsessual Kodeksi\"",
-      "category": "c1795507952326",
-      "price": 160000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p37_1795508847150.jpg",
+      "price": 160000,
       "images": [
         "images/p37_1795508847150.jpg"
       ],
-      "image": "images/p37_1795508847150.jpg",
-      "color": "#EEF2F7"
+      "category": "c1795507952326",
+      "available": true
     },
     {
       "id": "p38",
       "name": "Kitob \"Inson o'zida ishonch hosil qila bilishi va omma oldida gapira turib, odamlarga qanday ta'sir o'tkaza bilish haqida\" (Deyl Karnegi)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p38_1795509258591.jpg",
+      "price": 25000,
       "images": [
         "images/p38_1795509258591.jpg"
       ],
-      "image": "images/p38_1795509258591.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p39",
       "name": "Kitob \"Muvaffaqiyatli odamlarning xayotiy qoidalari\" (Deyl Karnegi)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p39_1795510527838.jpg",
+      "price": 25000,
       "images": [
         "images/p39_1795510527838.jpg"
       ],
-      "image": "images/p39_1795510527838.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p40",
       "name": "Kitob \"Qanday qilib dost orttirish va odamlarga ta'sir etish mumkin?\" (Deyl Karnegi)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p40_1795511075607.jpg",
+      "price": 25000,
       "images": [
         "images/p40_1795511075607.jpg"
       ],
-      "image": "images/p40_1795511075607.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p41",
       "name": "Kitob \"Mening o'g'rigina bolam\" (G'afur G'ulom)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p41_1795511405057.jpg",
+      "price": 25000,
       "images": [
         "images/p41_1795511405057.jpg"
       ],
-      "image": "images/p41_1795511405057.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p42",
       "name": "Kitob \"Boy bola aqlli bola\" (Robert Kiyosaki)",
-      "category": "c1794831359486",
-      "price": 30000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p42_1795524151671.jpg",
+      "price": 30000,
       "images": [
         "images/p42_1795524151671.jpg"
       ],
-      "image": "images/p42_1795524151671.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p43",
       "name": "Kitob \"Boy ota kambag'al ota\" (Robert T.Kiyosaki, Sharon L. Lechter)",
-      "category": "c1794831359486",
-      "price": 30000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p43_1795524194715.jpg",
+      "price": 30000,
       "images": [
         "images/p43_1795524194715.jpg"
       ],
-      "image": "images/p43_1795524194715.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p44",
       "name": "Kitob \"Dardingni sev\" (Valeriy Sinelnikov)",
-      "category": "c1794831359486",
-      "price": 33000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p44_1795512865251.jpg",
+      "price": 33000,
       "images": [
         "images/p44_1795512865251.jpg"
       ],
-      "image": "images/p44_1795512865251.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p45",
       "name": "Kitob \"Kaftingdagi kapalak\" (Axmad Sharif Izgoran)",
-      "category": "c1794831359486",
-      "price": 48000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p45_1795514045086.jpg",
+      "price": 48000,
       "images": [
         "images/p45_1795514045086.jpg"
       ],
-      "image": "images/p45_1795514045086.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p46",
       "name": "Kitob \"Ta'sir Psixologiyasi\" (Robert CHaldini)",
-      "category": "c1794831359486",
-      "price": 110000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p46_1795514455669.jpg",
+      "price": 110000,
       "images": [
         "images/p46_1795514455669.jpg"
       ],
-      "image": "images/p46_1795514455669.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p47",
       "name": "Kitob \"Jimjitlik\" (Said Ahmad)",
-      "category": "c1794831359486",
-      "price": 60000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p47_1795514921689.jpg",
+      "price": 60000,
       "images": [
         "images/p47_1795514921689.jpg"
       ],
-      "image": "images/p47_1795514921689.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p48",
       "name": "Kitob \"Tana tili\" (Allan Piz)",
-      "category": "c1794831359486",
-      "price": 50000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p48_1795515257636.jpg",
+      "price": 50000,
       "images": [
         "images/p48_1795515257636.jpg"
       ],
-      "image": "images/p48_1795515257636.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p49",
       "name": "Kitob \"Uch qalb\" (Jek London)",
-      "category": "c1794831359486",
-      "price": 45000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p49_1795515504121.jpg",
+      "price": 45000,
       "images": [
         "images/p49_1795515504121.jpg"
       ],
-      "image": "images/p49_1795515504121.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p50",
       "name": "Kitob \"Uchdan keyin kech\" 1-Kitob 12 Nashr (Masaru Ibuka)",
-      "category": "c1794831359486",
-      "price": 68000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p50_1795517261920.jpg",
+      "price": 68000,
       "images": [
         "images/p50_1795517261920.jpg"
       ],
-      "image": "images/p50_1795517261920.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p51",
       "name": "Kitob \"Samaradorlikning 21 yo'li\" (Brayan Treysi)",
-      "category": "c1794831359486",
-      "price": 42000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p51_1795516344665.jpg",
+      "price": 42000,
       "images": [
         "images/p51_1795516344665.jpg"
       ],
-      "image": "images/p51_1795516344665.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p52",
       "name": "Kitob \"24 soatda shaxmat o'rganish\" (Juja Polgar,Pol Truong,Lesli Gorvits)",
-      "category": "c1794831359486",
-      "price": 27000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p52_1795517238217.jpg",
+      "price": 27000,
       "images": [
         "images/p52_1795517238217.jpg"
       ],
-      "image": "images/p52_1795517238217.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p53",
       "name": "Kitob \"Vavilonlik eng boy odam\" (Jorj Samyuel Kleyson)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p53_1795517109607.jpg",
+      "price": 25000,
       "images": [
         "images/p53_1795517109607.jpg"
       ],
-      "image": "images/p53_1795517109607.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p54",
       "name": "Kitob \"Asrni qaritgan kun\" (Chingiz Aytmatov)",
-      "category": "c1794831359486",
-      "price": 30000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p54_1795517587282.jpg",
+      "price": 30000,
       "images": [
         "images/p54_1795517587282.jpg"
       ],
-      "image": "images/p54_1795517587282.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p55",
       "name": "Kitob \"Qiyomat\" (Chingiz Aytmatov)",
-      "category": "c1794831359486",
-      "price": 35000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p55_1795517809597.jpg",
+      "price": 35000,
       "images": [
         "images/p55_1795517809597.jpg"
       ],
-      "image": "images/p55_1795517809597.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p56",
       "name": "Kitob \"Xo'jand qal'asi\" (Mirmuhsin)",
-      "category": "c1794831359486",
-      "price": 40000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p56_1795518081679.jpg",
+      "price": 40000,
       "images": [
         "images/p56_1795518081679.jpg"
       ],
-      "image": "images/p56_1795518081679.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p57",
       "name": "Kitob \"Chinor\" (Asqad Muxtor)",
-      "category": "c1794831359486",
-      "price": 30000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p57_1795518473101.jpg",
+      "price": 30000,
       "images": [
         "images/p57_1795518473101.jpg"
       ],
-      "image": "images/p57_1795518473101.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p58",
       "name": "Kitob \"Me'mor\" (Mirmuhsin)",
-      "category": "c1794831359486",
-      "price": 27000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p58_1795518670772.jpg",
+      "price": 27000,
       "images": [
         "images/p58_1795518670772.jpg"
       ],
-      "image": "images/p58_1795518670772.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p59",
       "name": "Kitob \"Garov\" (Anton Pavlovich Chexov)",
-      "category": "c1794831359486",
-      "price": 22000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p59_1795518898282.jpg",
+      "price": 22000,
       "images": [
         "images/p59_1795518898282.jpg"
       ],
-      "image": "images/p59_1795518898282.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p60",
       "name": "Kitob \"Oltin zanglamas\" (Shuhrat)",
-      "category": "c1794831359486",
-      "price": 30000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p60_1795519121906.jpg",
+      "price": 30000,
       "images": [
         "images/p60_1795519121906.jpg"
       ],
-      "image": "images/p60_1795519121906.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p61",
       "name": "Kitob \"Jaziramadagi odamlar\" (Luqmon Borixon)",
-      "category": "c1794831359486",
-      "price": 47000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p61_1795519347988.jpg",
+      "price": 47000,
       "images": [
         "images/p61_1795519347988.jpg"
       ],
-      "image": "images/p61_1795519347988.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p62",
       "name": "Kitob \"Jazosiz tarbiya 2\" (Adem Gunesh)",
-      "category": "c1794831359486",
-      "price": 50000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p62_1795519596867.jpg",
+      "price": 50000,
       "images": [
         "images/p62_1795519596867.jpg"
       ],
-      "image": "images/p62_1795519596867.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p63",
       "name": "Kitob \"Qo'rquv Psixologiyasi\" (Yulduz Burkovik O'g'uz Tan)",
-      "category": "c1794831359486",
-      "price": 75000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p63_1795519906015.jpg",
+      "price": 75000,
       "images": [
         "images/p63_1795519906015.jpg"
       ],
-      "image": "images/p63_1795519906015.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p64",
       "name": "Kitob \"Yolg'on Psixologiyasi\" (Pol Ekman)",
-      "category": "c1794831359486",
-      "price": 100000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p64_1795520268291.jpg",
+      "price": 100000,
       "images": [
         "images/p64_1795520268291.jpg"
       ],
-      "image": "images/p64_1795520268291.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p65",
       "name": "Kitob \"Kelishuv Psixologiyasi\" (Robert Chaldini)",
-      "category": "c1794831359486",
-      "price": 100000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p65_1795520536660.jpg",
+      "price": 100000,
       "images": [
         "images/p65_1795520536660.jpg"
       ],
-      "image": "images/p65_1795520536660.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p66",
       "name": "Kitob \"Million dollarlik xatolar\" (Pavel Annenkov)",
-      "category": "c1794831359486",
-      "price": 90000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p66_1795520793218.jpg",
+      "price": 90000,
       "images": [
         "images/p66_1795520793218.jpg"
       ],
-      "image": "images/p66_1795520793218.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p67",
       "name": "Kitob \"Otamdan qolgan dalalar\" (Tog'ay Murod)",
-      "category": "c1794831359486",
-      "price": 80000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p67_1795521279405.jpg",
+      "price": 80000,
       "images": [
         "images/p67_1795521279405.jpg"
       ],
-      "image": "images/p67_1795521279405.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p68",
       "name": "Kitob \"Menkim, Sohibqiron-Jaxongir Temur\" (Marseliy Brion)",
-      "category": "c1794831359486",
-      "price": 50000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p68_1795521634332.jpg",
+      "price": 50000,
       "images": [
         "images/p68_1795521634332.jpg"
       ],
-      "image": "images/p68_1795521634332.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p69",
       "name": "Kitob \"Temur tuzuklari\" (Amir Temur)",
-      "category": "c1794831359486",
-      "price": 27000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p69_1795522494941.jpg",
+      "price": 27000,
       "images": [
         "images/p69_1795522494941.jpg"
       ],
-      "image": "images/p69_1795522494941.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p70",
       "name": "Kitob \"Ulug'bek xazinasi\" (Odil Yoqubov)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p70_1795523069434.jpg",
+      "price": 25000,
       "images": [
         "images/p70_1795523069434.jpg"
       ],
-      "image": "images/p70_1795523069434.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p71",
       "name": "Kitob \"Bolalik xotiralarim\" (Muso Toshmuhammad O'g'li Oybek)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p71_1795523368350.jpg",
+      "price": 25000,
       "images": [
         "images/p71_1795523368350.jpg"
       ],
-      "image": "images/p71_1795523368350.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p72",
       "name": "Kitob \"Avvalo... bolalik\" (Toxir Malik)",
-      "category": "c1794831359486",
-      "price": 45000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p72_1795778824915.jpg",
+      "price": 45000,
       "images": [
-        "images/p72_1795596293642.jpg"
+        "images/p72_1795778824915.jpg"
       ],
-      "image": "images/p72_1795596293642.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p73",
       "name": "Kitob \"Otoyning tug'ilgan yili\" (Erkin A'zam)",
-      "category": "c1794831359486",
-      "price": 27000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p73_1795778808919.jpg",
+      "price": 27000,
       "images": [
-        "images/p73_1795604609790.jpg"
+        "images/p73_1795778808919.jpg"
       ],
-      "image": "images/p73_1795604609790.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p74",
       "name": "Kitob \"Xamsa\" (Alisher Navoiy)",
-      "category": "c1794831359486",
-      "price": 33000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p74_1795779628074.jpg",
+      "price": 33000,
       "images": [
-        "images/p74_1795604801248.jpg"
+        "images/p74_1795779628074.jpg"
       ],
-      "image": "images/p74_1795604801248.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p75",
       "name": "Kitob \"Saylanma 2 jild\" (Tog'ay Murod)",
-      "category": "c1794831359486",
-      "price": 33000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p75_1795779682511.jpg",
+      "price": 33000,
       "images": [
-        "images/p75_1795605070581.jpg"
+        "images/p75_1795779682511.jpg"
       ],
-      "image": "images/p75_1795605070581.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p76",
-      "name": "Kitob \"Shamol\" (Xolid Xusanyiy)",
-      "category": "c1794831359486",
-      "price": 40000,
+      "name": "Kitob \"Shamol ortidan yugurib\" (Xolid Xusanyiy)",
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p76_1795779739193.jpg",
+      "price": 40000,
       "images": [
-        "images/p76_1795605456985.jpg"
+        "images/p76_1795779739193.jpg"
       ],
-      "image": "images/p76_1795605456985.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p77",
       "name": "Kitob \"Yulduzlar aybdor\" (Jon Grin)",
-      "category": "c1794831359486",
-      "price": 55000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p77_1795779802717.jpg",
+      "price": 55000,
       "images": [
-        "images/p77_1795605658067.jpg"
+        "images/p77_1795779802717.jpg"
       ],
-      "image": "images/p77_1795605658067.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p78",
       "name": "Kitob \"Sarvqomat dilbarim\" (Chingiz Aytmatov)",
-      "category": "c1794831359486",
-      "price": 15000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p78_1795779863634.jpg",
+      "price": 15000,
       "images": [
-        "images/p78_1795605884514.jpg"
+        "images/p78_1795779863634.jpg"
       ],
-      "image": "images/p78_1795605884514.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p79",
       "name": "Kitob \"Anor' (Abdulla Qahhor)",
-      "category": "c1794831359486",
-      "price": 15000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p79_1795779903818.jpg",
+      "price": 15000,
       "images": [
-        "images/p79_1795606064504.jpg"
+        "images/p79_1795779903818.jpg"
       ],
-      "image": "images/p79_1795606064504.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p80",
       "name": "Kitob \"Jayhun ustida bulutlar\" (Mirkarim Osim)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p80_1795779934288.jpg",
+      "price": 25000,
       "images": [
-        "images/p80_1795606316156.jpg"
+        "images/p80_1795779934288.jpg"
       ],
-      "image": "images/p80_1795606316156.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p81",
       "name": "Kitob \"Bir vijdon uyg'onur\" (Ahmad Lutfiy Qozonchi)",
-      "category": "c1794831359486",
-      "price": 22000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p81_1795779977769.jpg",
+      "price": 22000,
       "images": [
-        "images/p81_1795607063269.jpg"
+        "images/p81_1795779977769.jpg"
       ],
-      "image": "images/p81_1795607063269.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p82",
       "name": "Kitob \"O'n besh yoshli millioner\" (Xudoyberdi To'xtaboyev)",
-      "category": "c1794831359486",
-      "price": 15000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p82_1796301032503.jpg",
+      "price": 15000,
       "images": [
-        "images/p82_1795607248994.jpg"
+        "images/p82_1796301032503.jpg"
       ],
-      "image": "images/p82_1795607248994.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p83",
       "name": "Kitob \"Mungli ko'zlar\" (Xudoyberdi To'xtaboyev)",
-      "category": "c1794831359486",
-      "price": 15000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p83_1796300935895.jpg",
+      "price": 15000,
       "images": [
-        "images/p83_1795607428178.jpg"
+        "images/p83_1796300935895.jpg"
       ],
-      "image": "images/p83_1795607428178.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p84",
       "name": "Kitob \"Shirin qovunlar mamlakati\" (Xudoyberdi To'xtaboyev)",
-      "category": "c1794831359486",
-      "price": 15000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p84_1796301151503.jpg",
+      "price": 15000,
       "images": [
-        "images/p84_1795607639779.jpg"
+        "images/p84_1796301151503.jpg"
       ],
-      "image": "images/p84_1795607639779.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p85",
       "name": "Kitob \"Jannati odamlar\" ( Xudoyberdi To'xtaboyev)",
-      "category": "c1794831359486",
-      "price": 15000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p85_1796462118598.jpg",
+      "price": 15000,
       "images": [
-        "images/p85_1795607845919.jpg"
+        "images/p85_1796462118598.jpg"
       ],
-      "image": "images/p85_1795607845919.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p86",
       "name": "Kitob \"Besh bolali yigitcha\" (Xudoyberdi To'xtaboyev)",
-      "category": "c1794831359486",
-      "price": 15000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p86_1796462214814.jpg",
+      "price": 15000,
       "images": [
-        "images/p86_1795608123456.jpg"
+        "images/p86_1796462214814.jpg"
       ],
-      "image": "images/p86_1795608123456.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p87",
       "name": "Kitob \"Qaylardasan bolaligim\" (Xudoyberdi To'xtaboyev)",
-      "category": "c1794831359486",
-      "price": 15000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p87_1796462299975.jpg",
+      "price": 15000,
       "images": [
-        "images/p87_1795608300595.jpg"
+        "images/p87_1796462299975.jpg"
       ],
-      "image": "images/p87_1795608300595.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p88",
       "name": "Kitob \"Ruhlar isyoni\" (Erkin Vohidov)",
-      "category": "c1794831359486",
-      "price": 15000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p88_1796462409999.jpg",
+      "price": 15000,
       "images": [
-        "images/p88_1795608540445.jpg"
+        "images/p88_1796462409999.jpg"
       ],
-      "image": "images/p88_1795608540445.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p89",
       "name": "Kitob \"Zulmat ichra nur\" (Mirkarim Osim)",
-      "category": "c1794831359486",
-      "price": 22000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p89_1796462503836.jpg",
+      "price": 22000,
       "images": [
-        "images/p89_1795608742754.jpg"
+        "images/p89_1796462503836.jpg"
       ],
-      "image": "images/p89_1795608742754.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p90",
       "name": "Kitob \"Sohibqiron\" (Abdulla Oripov)",
-      "category": "c1794831359486",
-      "price": 12000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p90_1796806381371.jpg",
+      "price": 12000,
       "images": [
-        "images/p90_1795608958143.jpg"
+        "images/p90_1796806381371.jpg"
       ],
-      "image": "images/p90_1795608958143.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p91",
       "name": "Kitob \"Yulduzli tunlar\" (Pirimqul Qodirov)",
-      "category": "c1794831359486",
-      "price": 30000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p91_1796981429595.jpg",
+      "price": 30000,
       "images": [
-        "images/p91_1795609396761.jpg"
+        "images/p91_1796981429595.jpg"
       ],
-      "image": "images/p91_1795609396761.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p92",
       "name": "Kitob \"Kecha va Kunduz\" (Cho'lpon)",
-      "category": "c1794831359486",
-      "price": 20000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p92_1796981518002.jpg",
+      "price": 20000,
       "images": [
-        "images/p92_1795609664851.jpg"
+        "images/p92_1796981518002.jpg"
       ],
-      "image": "images/p92_1795609664851.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p93",
       "name": "Kitob \"Mehrobdan chayon\" (Abdulla Qodiriy)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p93_1796981708142.jpg",
+      "price": 25000,
       "images": [
-        "images/p93_1795609946291.jpg"
+        "images/p93_1796981708142.jpg"
       ],
-      "image": "images/p93_1795609946291.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p94",
       "name": "Kitob \"O'tkan kunlar\" (Abdulla Qodiriy)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p94_1796981629837.jpg",
+      "price": 25000,
       "images": [
-        "images/p94_1795610140519.jpg"
+        "images/p94_1796981629837.jpg"
       ],
-      "image": "images/p94_1795610140519.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p95",
       "name": "Kitob \"Molxona\" (Jorj Oruell)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p95_1796981784303.jpg",
+      "price": 25000,
       "images": [
-        "images/p95_1795610336680.jpg"
+        "images/p95_1796981784303.jpg"
       ],
-      "image": "images/p95_1795610336680.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p96",
       "name": "Kitob \"Odam bo'lish qiyin\" (O'lmas Umarbekov)",
-      "category": "c1794831359486",
-      "price": 25000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p96_1796981911711.jpg",
+      "price": 25000,
       "images": [
-        "images/p96_1795610573344.jpg"
+        "images/p96_1796981911711.jpg"
       ],
-      "image": "images/p96_1795610573344.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p97",
       "name": "Kitob \"1984\" (Jorj Oruell)",
-      "category": "c1794831359486",
-      "price": 65000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p97_1796300644977.jpg",
+      "price": 65000,
       "images": [
-        "images/p97_1795611599767.jpg"
+        "images/p97_1796300644977.jpg"
       ],
-      "image": "images/p97_1795611599767.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
     },
     {
       "id": "p98",
       "name": "Kitob \"Ko'hna dunyo\" (Odil Yoqubov)",
-      "category": "c1794831359486",
-      "price": 35000,
       "unit": "dona",
+      "color": "#EEF2F7",
       "emoji": "📦",
-      "available": true,
+      "image": "images/p98_1796982254998.jpg",
+      "price": 35000,
       "images": [
-        "images/p98_1795611819976.jpg"
+        "images/p98_1796982254998.jpg"
       ],
-      "image": "images/p98_1795611819976.jpg",
-      "color": "#EEF2F7"
+      "category": "c1794831359486",
+      "available": true
+    },
+    {
+      "id": "p99",
+      "name": "Kitob\"Поехали!2\"(Станислав Чернышов Алла Чернышова)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p99_1796982779449.jpg",
+      "price": 10000,
+      "images": [
+        "images/p99_1796982779449.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true
+    },
+    {
+      "id": "p100",
+      "name": "Kitob\"Поехали!1\"(Старилфв Черышов)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p100_1796983191594.jpg",
+      "price": 15000,
+      "images": [
+        "images/p100_1796983191594.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true
+    },
+    {
+      "id": "p101",
+      "name": "Kitob\"Букварь\" (Н.С.Жукова)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p101_1796983428833.jpg",
+      "price": 15000,
+      "images": [
+        "images/p101_1796983428833.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true
     }
   ]
 }
