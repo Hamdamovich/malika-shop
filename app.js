@@ -124,14 +124,21 @@
     if (inTelegram && state.view === "catalog") tg.BackButton.hide();
     render();
   }
+  // Chegirma foizi (eski narx hozirgidan katta bo'lsa)
+  function salePct(p) {
+    return p.old_price > p.price && p.price > 0 ? Math.round((1 - p.price / p.old_price) * 100) : 0;
+  }
   function renderViewer() {
     if (!state.viewer) return;
     const p = state.byId[state.viewer], qty = state.cart[p.id] || 0;
     const cat = state.categories.find((c) => c.id === p.category);
+    const sale = salePct(p);
     $("#viewer-body").innerHTML = `<div class="viewer-info">
-      <div class="viewer-price">${money(p.price)} <span>/ ${esc(p.unit || "dona")}</span></div>
+      <div class="viewer-price">${money(p.price)} <span>/ ${esc(p.unit || "dona")}</span>
+        ${sale ? `<s class="viewer-old">${money(p.old_price)}</s> <b class="viewer-sale">-${sale}%</b>` : ""}</div>
       <div class="viewer-name">${esc(p.name)}</div>
       ${cat ? `<div class="viewer-cat">${esc(cat.emoji || "")} ${esc(cat.name)}</div>` : ""}
+      ${p.desc ? `<div class="viewer-desc">${esc(p.desc).replace(/\n/g, "<br>")}</div>` : ""}
     </div>`;
     $("#viewer-bar").innerHTML = qty
       ? `${stepper(p.id, qty)}<button class="go-btn" data-act="go-cart">Savatga o'tish</button>`
@@ -154,8 +161,10 @@
     $("#empty").hidden = list.length > 0;
     $("#grid").innerHTML = list.map((p) => {
       const qty = state.cart[p.id] || 0;
-      return `<div class="card">${thumb(p)}<div class="card-body">
+      const sale = salePct(p);
+      return `<div class="card">${sale ? `<span class="sale-badge">-${sale}%</span>` : ""}${thumb(p)}<div class="card-body">
         <div class="card-price">${money(p.price)} <span class="card-unit">/ ${esc(p.unit || "dona")}</span></div>
+        ${sale ? `<div class="card-old">${money(p.old_price)}</div>` : ""}
         <div class="card-name">${esc(p.name)}</div>
         ${qty ? stepper(p.id, qty) : `<button class="add-btn" data-act="add" data-id="${p.id}">Savatga</button>`}
       </div></div>`;

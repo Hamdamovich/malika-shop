@@ -1481,6 +1481,22 @@
       ],
       "category": "c1794831359486",
       "available": true
+    },
+    {
+      "id": "p102",
+      "desc": "",
+      "name": "Kitob \"Русские Падежи\" (Н.Т.Мелех, И.И.Баранова)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p102_1796990433852.jpg",
+      "price": 15000,
+      "images": [
+        "images/p102_1796990433852.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
