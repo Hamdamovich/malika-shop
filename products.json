@@ -1675,6 +1675,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p114",
+      "name": "Kitob \"Bolalar ensiklopediyasi nima uchun va shuning uchun\"",
+      "category": "c1794831359486",
+      "price": 70000,
+      "unit": "dona",
+      "emoji": "📦",
+      "available": true,
+      "old_price": 0,
+      "desc": "Bolalar aqli salohiyatini rivojlantirish  uchun qo'lanma",
+      "color": "#EEF2F7",
+      "images": [
+        "images/p114_1797078878293.jpg"
+      ],
+      "image": "images/p114_1797078878293.jpg"
     }
   ]
 }
