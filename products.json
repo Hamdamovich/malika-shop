@@ -1531,6 +1531,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 45000
+    },
+    {
+      "id": "p105",
+      "desc": "",
+      "name": "Kitob \"Замонавий рус тили грамматикаси\" (Зарифа Ускироиа)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p105_1797067506176.jpg",
+      "price": 25000,
+      "images": [
+        "images/p105_1797067506176.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p106",
+      "desc": "",
+      "name": "Kitob \"Уроки французского\"(В,Распутин)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p106_1797067950156.jpg",
+      "price": 25000,
+      "images": [
+        "images/p106_1797067950156.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
