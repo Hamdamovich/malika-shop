@@ -1583,14 +1583,14 @@
     {
       "id": "p108",
       "desc": "",
-      "name": "Kitob \"Бук\"",
+      "name": "Kitob \"Азбука и пропись в кинге\"",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
-      "image": "images/p108_1797072348199.jpg",
-      "price": 40000,
+      "image": "images/p108_1797075989525.jpg",
+      "price": 30000,
       "images": [
-        "images/p108_1797072348199.jpg"
+        "images/p108_1797075989525.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
@@ -1627,6 +1627,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 37000
+    },
+    {
+      "id": "p111",
+      "desc": "",
+      "name": "Kitob \"Азбука\" (В,Г,Пронин)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p111_1797076259336.jpg",
+      "price": 15000,
+      "images": [
+        "images/p111_1797076259336.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p112",
+      "desc": "",
+      "name": "Kitob \"Alifbe o'qish va yozish kitobi\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p112_1797077008041.jpg",
+      "price": 33000,
+      "images": [
+        "images/p112_1797077008041.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p113",
+      "desc": "",
+      "name": "Kitob \"Новая детская енцуклопедия\" (Л,Усачёва А,Журавлёва)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p113_1797077812313.jpg",
+      "price": 90000,
+      "images": [
+        "images/p113_1797077812313.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
