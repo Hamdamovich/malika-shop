@@ -1663,7 +1663,7 @@
     {
       "id": "p113",
       "desc": "",
-      "name": "Kitob \"Новая детская енцуклопедия\" (Л,Усачёва А,Журавлёва)",
+      "name": "Kitob \"Новая детская энцуклопедия\" (Л,Усачёва А,Журавлёва)",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -1671,6 +1671,38 @@
       "price": 90000,
       "images": [
         "images/p113_1797077812313.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p114",
+      "desc": "Bolalar aqli salohiyatini rivojlantirish  uchun qo'lanma",
+      "name": "Kitob \"Bolalar ensiklopediyasi nima uchun va shuning uchun\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p114_1797078878293.jpg",
+      "price": 70000,
+      "images": [
+        "images/p114_1797078878293.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p115",
+      "desc": "",
+      "name": "Kitob \"Большая детская энциклопедия\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p115_1797080151558.jpg",
+      "price": 150000,
+      "images": [
+        "images/p115_1797080151558.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
