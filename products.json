@@ -1482,7 +1482,7 @@
       ],
       "category": "c1794831359486",
       "available": true,
-      "old_price": 0
+      "old_price": 20000
     },
     {
       "id": "p102",
@@ -1579,6 +1579,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 15000
+    },
+    {
+      "id": "p108",
+      "desc": "",
+      "name": "Kitob \"Бук\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p108_1797072348199.jpg",
+      "price": 40000,
+      "images": [
+        "images/p108_1797072348199.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p109",
+      "desc": "",
+      "name": "Kitob \"Букварь\" (Надежда Жукова)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p109_1797074849346.jpg",
+      "price": 40000,
+      "images": [
+        "images/p109_1797074849346.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p110",
+      "desc": "",
+      "name": "Kitob \"Букварь дошкольника\"  (В,Г,Пронин)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p110_1797075209068.jpg",
+      "price": 33000,
+      "images": [
+        "images/p110_1797075209068.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 37000
     }
   ]
 }
