@@ -1563,6 +1563,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p107",
+      "desc": "",
+      "name": "Kitob \"Живая азбука\" (В,Степанов)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p107_1797068608681.jpg",
+      "price": 12000,
+      "images": [
+        "images/p107_1797068608681.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 15000
     }
   ]
 }
