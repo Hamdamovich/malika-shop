@@ -51,6 +51,11 @@
       "id": "boshqa",
       "name": "Boshqa",
       "emoji": "✂️"
+    },
+    {
+      "id": "c1797242658547",
+      "name": "222000",
+      "emoji": "📦"
     }
   ],
   "products": [
@@ -1735,6 +1740,54 @@
       "price": 70000,
       "images": [
         "images/p117_1797240992893.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p118",
+      "desc": "",
+      "name": "Kitob \"Bolalar ensiklopediyasi dinozavrlar olami\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p118_1797242250423.jpg",
+      "price": 70000,
+      "images": [
+        "images/p118_1797242250423.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p119",
+      "desc": "",
+      "name": "Kitob \"Atlas odam anatomiyasi 1-2\" (N.K.Ahmedov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p119_1797242731415.jpg",
+      "price": 220000,
+      "images": [
+        "images/p119_1797242731415.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p120",
+      "desc": "Bu kitob bolalar aqli faoliyatini rivojlantiradi",
+      "name": "Kitob \"Katta kitob\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p120_1797253221963.jpg",
+      "price": 120000,
+      "images": [
+        "images/p120_1797253221963.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
