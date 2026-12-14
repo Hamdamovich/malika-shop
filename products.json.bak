@@ -1707,6 +1707,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p116",
+      "desc": "",
+      "name": "Kitob \"Bolalar ensiklopediyasi hayvonot olami\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p116_1797240712574.jpg",
+      "price": 70000,
+      "images": [
+        "images/p116_1797240712574.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p117",
+      "desc": "",
+      "name": "Kitob \"Bolalar ensiklopediyasi uy hayvonlari\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p117_1797240992893.jpg",
+      "price": 70000,
+      "images": [
+        "images/p117_1797240992893.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
