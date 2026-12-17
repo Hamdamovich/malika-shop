@@ -1844,7 +1844,7 @@
     {
       "id": "p124",
       "desc": "",
-      "name": "Kitob \"Bolalar ensiklopediyasi ajoyib jonivorlar\"",
+      "name": "Kitob \"Bolalar ensiklopediyasi\"  (Ajoyib jonivorlar)",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -1852,6 +1852,22 @@
       "price": 20000,
       "images": [
         "images/p124_1797500445540.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p125",
+      "desc": "",
+      "name": "Kitob \"Bolalar ensiklopediyasi\" (Aviatsiya)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p125_1797500834261.jpg",
+      "price": 20000,
+      "images": [
+        "images/p125_1797500834261.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
