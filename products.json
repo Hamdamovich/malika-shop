@@ -1824,6 +1824,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p123",
+      "desc": "",
+      "name": "Kitob \"Енциклопедия автомобили\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p123_1797500107755.jpg",
+      "price": 65000,
+      "images": [
+        "images/p123_1797500107755.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
