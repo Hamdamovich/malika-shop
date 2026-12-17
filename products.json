@@ -1936,6 +1936,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p130",
+      "desc": "",
+      "name": "Kitob \"Кўзларингни ҳаромдан сақла\" (Мерве Ўзжан)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p130_1797507340294.jpg",
+      "price": 110000,
+      "images": [
+        "images/p130_1797507340294.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
