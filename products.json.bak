@@ -1792,6 +1792,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p121",
+      "desc": "",
+      "name": "Kitob \"Енциклўпедия 100 уроков этикета\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p121_1797499334992.jpg",
+      "price": 65000,
+      "images": [
+        "images/p121_1797499334992.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
