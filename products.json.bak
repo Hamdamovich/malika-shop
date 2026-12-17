@@ -1952,6 +1952,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p131",
+      "desc": "",
+      "name": "Kitob \"Д бўлими\" (Фрида Макфадден)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p131_1797507740185.jpg",
+      "price": 100000,
+      "images": [
+        "images/p131_1797507740185.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
