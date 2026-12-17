@@ -1808,6 +1808,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p122",
+      "desc": "",
+      "name": "Kitob \"Енциклопедия космос\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p122_1797499807429.jpg",
+      "price": 65000,
+      "images": [
+        "images/p122_1797499807429.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
