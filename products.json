@@ -1872,6 +1872,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p126",
+      "desc": "",
+      "name": "Kitob \"Bolalar ensiklopediyasi\" (Dunyo Mo'jizalari)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p126_1797502907208.jpg",
+      "price": 20000,
+      "images": [
+        "images/p126_1797502907208.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
