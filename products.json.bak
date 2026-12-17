@@ -1904,6 +1904,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p128",
+      "desc": "",
+      "name": "Kitob \"Navoiy\" (Oybek)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p128_1797505636999.jpg",
+      "price": 30000,
+      "images": [
+        "images/p128_1797505636999.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
