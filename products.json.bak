@@ -1984,6 +1984,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p133",
+      "desc": "",
+      "name": "Kitob \"Choliqushi\" (Rashod Nuri Guntekin)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p133_1797508467080.jpg",
+      "price": 30000,
+      "images": [
+        "images/p133_1797508467080.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
