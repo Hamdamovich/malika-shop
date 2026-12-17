@@ -1888,6 +1888,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p127",
+      "desc": "",
+      "name": "Kitob \"Bolalar ensiklopediyasi\" (Odam tanasi)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p127_1797503104615.jpg",
+      "price": 20000,
+      "images": [
+        "images/p127_1797503104615.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
