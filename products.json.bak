@@ -1920,6 +1920,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p129",
+      "desc": "",
+      "name": "Kitob \"Соҳилсиз денгиз\" (Аҳмад Муҳаммад Турсун)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p129_1797506729264.jpg",
+      "price": 65000,
+      "images": [
+        "images/p129_1797506729264.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
