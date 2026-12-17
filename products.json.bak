@@ -1968,6 +1968,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p132",
+      "desc": "",
+      "name": "Kitob \"Daftar hoshiyasidagi bitiklar\" (O'tkir Hoshimov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p132_1797508266588.jpg",
+      "price": 25000,
+      "images": [
+        "images/p132_1797508266588.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
