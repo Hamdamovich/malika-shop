@@ -2240,6 +2240,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p149",
+      "desc": "",
+      "name": "Kitob \"Sherlok to'rtovlon belgisi\" (Artur Konan Doyl)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p149_1797594549823.jpg",
+      "price": 50000,
+      "images": [
+        "images/p149_1797594549823.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
