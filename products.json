@@ -2112,6 +2112,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p141",
+      "desc": "",
+      "name": "Kitob \"Buvamning oshqozonidagi mamlakat\" (Qobiljoooon Shermatov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p141_1797591431946.jpg",
+      "price": 110000,
+      "images": [
+        "images/p141_1797591431946.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
