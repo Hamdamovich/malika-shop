@@ -2160,6 +2160,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p144",
+      "desc": "",
+      "name": "Kitob \"Robinzon kuruzoning hayoti va ajoyib sarguzashtlar\" (Daniyel Defo)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p144_1797592571798.jpg",
+      "price": 25000,
+      "images": [
+        "images/p144_1797592571798.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p145",
+      "desc": "",
+      "name": "Kitob \"Atrof to'la ahmoqlar\" (Tomas Erikson)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p145_1797592803154.jpg",
+      "price": 80000,
+      "images": [
+        "images/p145_1797592803154.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
