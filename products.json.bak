@@ -2048,6 +2048,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p137",
+      "desc": "",
+      "name": "Kitob \"Ensiklopediya\" (Aviatsiya)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p137_1797589841655.jpg",
+      "price": 37000,
+      "images": [
+        "images/p137_1797589841655.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p138",
+      "desc": "",
+      "name": "Kitob \"Ensiklopediya\" (Tankalar haqida)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p138_1797589987262.jpg",
+      "price": 37000,
+      "images": [
+        "images/p138_1797589987262.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
