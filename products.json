@@ -2016,6 +2016,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p135",
+      "desc": "",
+      "name": "Kitob \"Bolalar ensiklopediyasi\" (Texnikalari)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p135_1797588541033.jpg",
+      "price": 50000,
+      "images": [
+        "images/p135_1797588541033.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
