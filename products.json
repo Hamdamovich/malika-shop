@@ -2032,6 +2032,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p136",
+      "desc": "",
+      "name": "Kitob \"Bolalar ensiklopediyasi\" (Uy hayvonlari)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p136_1797589697646.jpg",
+      "price": 50000,
+      "images": [
+        "images/p136_1797589697646.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
