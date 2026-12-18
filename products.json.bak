@@ -2096,6 +2096,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p140",
+      "desc": "O'zbek va Ingiliz tilidagi o'zbek xalq ertagi",
+      "name": "Kitob \"Sehirli so'z\" (O'zbek xalq ertaklari) \"Magical word\" (Uzbek folk tales)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p140_1797591168913.jpg",
+      "price": 35000,
+      "images": [
+        "images/p140_1797591168913.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
