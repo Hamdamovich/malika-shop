@@ -2128,6 +2128,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p142",
+      "desc": "",
+      "name": "Kitob \"Chumolilar saltanati\" (Erkin Malik)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p142_1797591626108.jpg",
+      "price": 80000,
+      "images": [
+        "images/p142_1797591626108.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
