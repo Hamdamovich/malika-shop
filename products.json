@@ -2208,6 +2208,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p147",
+      "desc": "",
+      "name": "Kitob \"Gulliverning sayohatlari\" (Jonatan Svift)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p147_1797593511106.jpg",
+      "price": 25000,
+      "images": [
+        "images/p147_1797593511106.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
