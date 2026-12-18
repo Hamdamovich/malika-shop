@@ -2192,6 +2192,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p146",
+      "desc": "",
+      "name": "Kitob \"Robinzon kruzoning hayati va ajoyib sarguzashtlari\" (Daniyel Defo)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p146_1797593308084.jpg",
+      "price": 25000,
+      "images": [
+        "images/p146_1797593308084.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
