@@ -2144,6 +2144,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p143",
+      "desc": "",
+      "name": "Kitob \"Atrof to'la ahmoq rahbarlar va yalqov xodimlar\" (Tomas Erikson)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p143_1797591874634.jpg",
+      "price": 80000,
+      "images": [
+        "images/p143_1797591874634.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
