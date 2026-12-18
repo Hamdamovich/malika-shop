@@ -2224,6 +2224,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p148",
+      "desc": "",
+      "name": "Kitob \"Sherlok\" (Artur Konan Doyl)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p148_1797593933476.jpg",
+      "price": 50000,
+      "images": [
+        "images/p148_1797593933476.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
