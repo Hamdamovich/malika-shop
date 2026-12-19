@@ -2427,6 +2427,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p161",
+      "desc": "O'qish metodikasi",
+      "name": "Kitob \"Boshlang'ich sinflarda matematika\" (Mamanazar Djumayev)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p161_1797681152263.jpg",
+      "price": 50000,
+      "images": [
+        "images/p161_1797681152263.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
