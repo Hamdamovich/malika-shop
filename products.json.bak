@@ -2555,6 +2555,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 25000
+    },
+    {
+      "id": "p169",
+      "desc": "",
+      "name": "Kitob \"Sport\" (Yosh bilimdon ensiklopediyasi)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p169_1797683384707.jpg",
+      "price": 22000,
+      "images": [
+        "images/p169_1797683384707.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 25000
     }
   ]
 }
