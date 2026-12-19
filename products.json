@@ -2443,6 +2443,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p162",
+      "desc": "",
+      "name": "Kitob \"Ona tili o'qitish metodikasi\" (Boshlang'ich siniflarda)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p162_1797681378390.jpg",
+      "price": 40000,
+      "images": [
+        "images/p162_1797681378390.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 50000
     }
   ]
 }
