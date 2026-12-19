@@ -2491,6 +2491,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p165",
+      "desc": "2026 yil yangi versiya",
+      "name": "Kitob \"Yo'l harakati qoidalari\" (O'quv qolanma)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p165_1797682488463.jpg",
+      "price": 45000,
+      "images": [
+        "images/p165_1797682488463.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
