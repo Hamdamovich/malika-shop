@@ -2395,6 +2395,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p159",
+      "desc": "",
+      "name": "Kitob \"Janli hikoyalari\" (Huseyn Saviddin)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p159_1797679344590.jpg",
+      "price": 22000,
+      "images": [
+        "images/p159_1797679344590.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
