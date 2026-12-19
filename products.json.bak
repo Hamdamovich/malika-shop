@@ -2299,6 +2299,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p153",
+      "desc": "",
+      "name": "Kitob \"The pomegranate seeds\" (From mythological stories)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p153_1797677297938.jpg",
+      "price": 20000,
+      "images": [
+        "images/p153_1797677297938.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
