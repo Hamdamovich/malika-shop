@@ -2315,6 +2315,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p154",
+      "desc": "",
+      "name": "Kitob \"Tess of the d'urbervilles\" (Tomas Hardy)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p154_1797677618689.jpg",
+      "price": 20000,
+      "images": [
+        "images/p154_1797677618689.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
