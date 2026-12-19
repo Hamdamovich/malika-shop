@@ -2363,6 +2363,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p157",
+      "desc": "",
+      "name": "Kitob \"Doctor Marigold and the child's story\" (Charles Dickens)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p157_1797678752921.jpg",
+      "price": 20000,
+      "images": [
+        "images/p157_1797678752921.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
