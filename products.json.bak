@@ -2411,6 +2411,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p160",
+      "desc": "",
+      "name": "Kitob \"Yo'l harakati qoidalari (1-4)\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p160_1797680728634.jpg",
+      "price": 10000,
+      "images": [
+        "images/p160_1797680728634.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
