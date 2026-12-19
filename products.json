@@ -2379,6 +2379,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p158",
+      "desc": "",
+      "name": "Kitob \"Arms and the man\" (Shaw Bernard)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p158_1797679105499.jpg",
+      "price": 20000,
+      "images": [
+        "images/p158_1797679105499.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
