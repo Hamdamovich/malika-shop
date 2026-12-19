@@ -2571,6 +2571,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 25000
+    },
+    {
+      "id": "p170",
+      "desc": "",
+      "name": "Kitob \"Kemalar\" (Yosh bilimdon ensiklopediyasi)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p170_1797684120380.jpg",
+      "price": 22000,
+      "images": [
+        "images/p170_1797684120380.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 25000
     }
   ]
 }
