@@ -2256,6 +2256,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p150",
+      "desc": "",
+      "name": "Kitob \"Муҳaббфат\" (Абдулла Қаҳҳop)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p150_1797595953445.jpg",
+      "price": 15000,
+      "images": [
+        "images/p150_1797595953445.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
