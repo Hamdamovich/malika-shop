@@ -2459,6 +2459,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 50000
+    },
+    {
+      "id": "p163",
+      "desc": "",
+      "name": "Kitob \"Yo'l harakati qoidalariga suratli sharhlar\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p163_1797681716676.jpg",
+      "price": 50000,
+      "images": [
+        "images/p163_1797681716676.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
