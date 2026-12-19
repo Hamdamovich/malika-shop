@@ -2347,6 +2347,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p156",
+      "desc": "",
+      "name": "Kitob \"The dragon's teeth\" (From mythologica stories)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p156_1797678406170.jpg",
+      "price": 20000,
+      "images": [
+        "images/p156_1797678406170.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
