@@ -2523,6 +2523,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p167",
+      "desc": "",
+      "name": "Kitob \"Tanklar\" (Yosh bilimdon ensiklopediyasi)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p167_1797683034030.jpg",
+      "price": 22000,
+      "images": [
+        "images/p167_1797683034030.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 25000
     }
   ]
 }
