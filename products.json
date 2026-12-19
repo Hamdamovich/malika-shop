@@ -2539,6 +2539,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 25000
+    },
+    {
+      "id": "p168",
+      "desc": "",
+      "name": "Kitob \"Poyezlar\" (Yosh bilimdon ensiklopediyasi)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p168_1797683188367.jpg",
+      "price": 22000,
+      "images": [
+        "images/p168_1797683188367.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 25000
     }
   ]
 }
