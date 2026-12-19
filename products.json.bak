@@ -2331,6 +2331,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p155",
+      "desc": "",
+      "name": "Kitob \"Romeo and Juliet\" (Charles Dickens)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p155_1797677940773.jpg",
+      "price": 20000,
+      "images": [
+        "images/p155_1797677940773.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
