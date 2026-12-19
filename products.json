@@ -2507,6 +2507,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p166",
+      "desc": "Автомактаб учун",
+      "name": "Kitob \"Авто дафтар\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p166_1797682788031.jpg",
+      "price": 45000,
+      "images": [
+        "images/p166_1797682788031.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
