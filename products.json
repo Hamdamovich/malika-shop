@@ -2475,6 +2475,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p164",
+      "desc": "",
+      "name": "Kitob \" Йўл ҳаракати қоидалари\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p164_1797682208092.jpg",
+      "price": 40000,
+      "images": [
+        "images/p164_1797682208092.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
