@@ -2267,6 +2267,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p151",
+      "desc": "",
+      "name": "Kitob \"Мумала одоблари\" (Абу Ҳомид Ғаззолий)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p151_1797674586031.jpg",
+      "price": 50000,
+      "images": [
+        "images/p151_1797674586031.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p152",
+      "desc": "",
+      "name": "Kitob \"Anatomiya fiziologiya va palologiya\"  (A.Ahmedov, G.Ziyamutdinova)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p152_1797676535294.jpg",
+      "price": 80000,
+      "images": [
+        "images/p152_1797676535294.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
