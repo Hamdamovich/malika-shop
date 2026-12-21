@@ -3103,7 +3103,7 @@
     {
       "id": "p203",
       "desc": "",
-      "name": "Kitob \"Essential\" (4000 english words)",
+      "name": "Kitob \"Essentia 3\" (4000 english words)",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -3127,6 +3127,38 @@
       "price": 10000,
       "images": [
         "images/p204_1797837164305.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p205",
+      "desc": "",
+      "name": "Kitob \"Essential 5\" (4000 english words)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p205_1797837412328.jpg",
+      "price": 10000,
+      "images": [
+        "images/p205_1797837412328.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p206",
+      "desc": "",
+      "name": "Kitob \"Essential 6\" (4000 english words)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p206_1797837597888.jpg",
+      "price": 10000,
+      "images": [
+        "images/p206_1797837597888.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
