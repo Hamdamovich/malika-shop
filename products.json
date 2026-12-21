@@ -3167,7 +3167,7 @@
     {
       "id": "p207",
       "desc": "",
-      "name": "Kitob \"English vocabulary in use \"  (Cambridge)",
+      "name": "Kitob \"English vocabulary in use \" (Upper-intermediate)",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -3175,6 +3175,22 @@
       "price": 25000,
       "images": [
         "images/p207_1797843108622.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p208",
+      "desc": "",
+      "name": "Kitob \"English vocabulary in use \" (Elementary)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p208_1797845636241.jpg",
+      "price": 20000,
+      "images": [
+        "images/p208_1797845636241.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
