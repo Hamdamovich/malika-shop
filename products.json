@@ -3067,6 +3067,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p201",
+      "desc": "",
+      "name": "Kitob \"Essential 1\" (4000 english words)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p201_1797836704524.jpg",
+      "price": 10000,
+      "images": [
+        "images/p201_1797836704524.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p202",
+      "desc": "",
+      "name": "Kitob \"Essential 2\" (4000 english words)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p202_1797836837142.jpg",
+      "price": 10000,
+      "images": [
+        "images/p202_1797836837142.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
