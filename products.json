@@ -2827,6 +2827,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p186",
+      "desc": "",
+      "name": "Kitob \"Matematikadan masalalar to'plami 5-sinif\" (M.A.Mirzaahmedov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p186_1797832987721.jpg",
+      "price": 25000,
+      "images": [
+        "images/p186_1797832987721.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p187",
+      "desc": "",
+      "name": "Kitob \"Matematikadan masalalar to'plami 4-sinif\" (M.A.Mirzaahmedov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p187_1797833202987.jpg",
+      "price": 25000,
+      "images": [
+        "images/p187_1797833202987.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
