@@ -2875,6 +2875,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p189",
+      "desc": "",
+      "name": "Kitob \"Matematikadan testlar to'plami 1-2 siniflar\" (M.A.Mirzaahmedov, A.B.Akbarov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p189_1797833943084.jpg",
+      "price": 25000,
+      "images": [
+        "images/p189_1797833943084.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p190",
+      "desc": "",
+      "name": "Kitob \"New Round-up\" (Starter)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p190_1797834243309.jpg",
+      "price": 10000,
+      "images": [
+        "images/p190_1797834243309.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p191",
+      "desc": "",
+      "name": "Kitob \"New Round-up 1\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p191_1797834330774.jpg",
+      "price": 10000,
+      "images": [
+        "images/p191_1797834330774.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
