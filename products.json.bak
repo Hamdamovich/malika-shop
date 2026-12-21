@@ -2603,6 +2603,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p172",
+      "desc": "",
+      "name": "Kitob \"Prezident Al-Xorazmiy maktabiga testlar\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p172_1797826738037.jpg",
+      "price": 75000,
+      "images": [
+        "images/p172_1797826738037.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
