@@ -2987,6 +2987,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p196",
+      "desc": "",
+      "name": "Kitob \"New Round-up starter\" (Katta o'lchamda)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p196_1797835214964.jpg",
+      "price": 30000,
+      "images": [
+        "images/p196_1797835214964.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p197",
+      "desc": "",
+      "name": "Kitob \"New Round-up 1\" (Katta o'lchamda)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p197_1797835579856.jpg",
+      "price": 30000,
+      "images": [
+        "images/p197_1797835579856.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
