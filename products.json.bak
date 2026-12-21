@@ -2955,6 +2955,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p194",
+      "desc": "",
+      "name": "Kitob \"New Round-up 4\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p194_1797834724092.jpg",
+      "price": 10000,
+      "images": [
+        "images/p194_1797834724092.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p195",
+      "desc": "",
+      "name": "Kitob \"New Round-up 5 \"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p195_1797834794788.jpg",
+      "price": 10000,
+      "images": [
+        "images/p195_1797834794788.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
