@@ -2587,6 +2587,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 25000
+    },
+    {
+      "id": "p171",
+      "desc": "50 ta variant",
+      "name": "Kitob \"PM-maktabiga 1-bosqich testlar\" (Al-Xorazmiy maxsus testlar)",
+      "unit": "dona",
+      "color": "#FCE8EC",
+      "emoji": "📦",
+      "image": "images/p171_1797826471278.jpg",
+      "price": 75000,
+      "images": [
+        "images/p171_1797826471278.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
