@@ -2779,6 +2779,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p183",
+      "desc": "",
+      "name": "Kitob \"Matematika maxsus kitob\" (Marat Ibraimov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p183_1797832311839.jpg",
+      "price": 27000,
+      "images": [
+        "images/p183_1797832311839.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 30000
     }
   ]
 }
