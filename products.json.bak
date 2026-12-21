@@ -3019,6 +3019,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p198",
+      "desc": "",
+      "name": "Kitob \"New Round-up 2\" (Katta o'lchamda)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p198_1797835725039.jpg",
+      "price": 30000,
+      "images": [
+        "images/p198_1797835725039.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
