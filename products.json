@@ -2667,6 +2667,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p176",
+      "desc": "",
+      "name": "Kitob \"Tezkor matematika 5-7 sinif\" (N.No'monov,B.Ermatov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p176_1797828430452.jpg",
+      "price": 65000,
+      "images": [
+        "images/p176_1797828430452.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
