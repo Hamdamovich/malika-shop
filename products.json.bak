@@ -2699,6 +2699,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p178",
+      "desc": "",
+      "name": "Kitob \"Amaliy matematika 4-5 sinflar\" (N.No'monov,B.Ermatov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p178_1797829160492.jpg",
+      "price": 65000,
+      "images": [
+        "images/p178_1797829160492.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 65900
     }
   ]
 }
