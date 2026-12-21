@@ -2811,6 +2811,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p185",
+      "desc": "",
+      "name": "Kitob \"Algebradan masalalar to'plami 7-sinif\" (M.A.Mirzaahmedov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p185_1797832768751.jpg",
+      "price": 25000,
+      "images": [
+        "images/p185_1797832768751.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
