@@ -2619,6 +2619,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p173",
+      "desc": "",
+      "name": "Kitob \"Boshlang'ich matematika\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p173_1797826925127.jpg",
+      "price": 75000,
+      "images": [
+        "images/p173_1797826925127.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
