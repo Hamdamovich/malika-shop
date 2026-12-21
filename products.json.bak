@@ -2859,6 +2859,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p188",
+      "desc": "",
+      "name": "Kitob \"Matematikadan masalalar va ularni yechish 4-sinif\" (O.P.Boboyev,F.M.Qosimov",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p188_1797833448805.jpg",
+      "price": 18000,
+      "images": [
+        "images/p188_1797833448805.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
