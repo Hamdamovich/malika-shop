@@ -2747,6 +2747,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p181",
+      "desc": "",
+      "name": "Kitob \"Prezident maktabiga tayyorgarlik 1\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p181_1797831966250.jpg",
+      "price": 55000,
+      "images": [
+        "images/p181_1797831966250.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
