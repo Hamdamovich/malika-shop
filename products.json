@@ -2683,6 +2683,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p177",
+      "desc": "",
+      "name": "Kitob \"Tezkor matematika 4-6 siniflar\" (N.No'monov,B.Ermatov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p177_1797828674848.jpg",
+      "price": 65000,
+      "images": [
+        "images/p177_1797828674848.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
