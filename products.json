@@ -2795,6 +2795,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 30000
+    },
+    {
+      "id": "p184",
+      "desc": "",
+      "name": "Kitob \"Matematika masalalar to'plami 6-sinif\" (M.A.Mirzaahmedov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p184_1797832534154.jpg",
+      "price": 25000,
+      "images": [
+        "images/p184_1797832534154.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
