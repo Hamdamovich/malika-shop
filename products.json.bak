@@ -3035,6 +3035,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p199",
+      "desc": "",
+      "name": "Kitob \"New Round-up 3\" (Katta o'lchamda)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p199_1797835865513.jpg",
+      "price": 30000,
+      "images": [
+        "images/p199_1797835865513.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
