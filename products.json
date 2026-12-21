@@ -2635,6 +2635,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p174",
+      "desc": "A2 Levl",
+      "name": "Kitob \"Ingiliz tili\" (Prezident maktabiga tayyorlov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p174_1797827150713.jpg",
+      "price": 65000,
+      "images": [
+        "images/p174_1797827150713.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
