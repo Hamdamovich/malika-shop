@@ -2714,7 +2714,39 @@
       ],
       "category": "c1794831359486",
       "available": true,
-      "old_price": 65900
+      "old_price": 66000
+    },
+    {
+      "id": "p179",
+      "desc": "",
+      "name": "Kitob \"Tezkor matematika 3-5 siniflar\" (N.No'monov,B.Ermatov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p179_1797829483287.jpg",
+      "price": 65000,
+      "images": [
+        "images/p179_1797829483287.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p180",
+      "desc": "",
+      "name": "Kitob \"Amaliy matematika2-3 siniflar\" (N.No'monov,B.Ermatov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p180_1797831773080.jpg",
+      "price": 65000,
+      "images": [
+        "images/p180_1797831773080.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
