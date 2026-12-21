@@ -2651,6 +2651,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p175",
+      "desc": "",
+      "name": "Kitob \"Ingliz tili\" (Prezident va Al-Xorazmiy)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p175_1797827953822.jpg",
+      "price": 75000,
+      "images": [
+        "images/p175_1797827953822.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
