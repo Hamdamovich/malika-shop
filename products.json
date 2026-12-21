@@ -3051,6 +3051,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p200",
+      "desc": "",
+      "name": "Kitob \"Имло луғати\" (М,А,Нурмухамедова)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p200_1797836237143.jpg",
+      "price": 10000,
+      "images": [
+        "images/p200_1797836237143.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
