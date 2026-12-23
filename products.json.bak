@@ -3291,6 +3291,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p215",
+      "desc": "",
+      "name": "Kitob \"Test master\" (Мухинова,Х,Ш)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p215_1798009529862.jpg",
+      "price": 15000,
+      "images": [
+        "images/p215_1798009529862.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p216",
+      "desc": "",
+      "name": "Kitob \"Гарвард методи\" (Бен Сомин)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p216_1798009763367.jpg",
+      "price": 80000,
+      "images": [
+        "images/p216_1798009763367.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
