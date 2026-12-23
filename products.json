@@ -3679,7 +3679,7 @@
     {
       "id": "p239",
       "desc": "",
-      "name": "Kitob \"Navigate B1\" (Coursebook and wordbook) Katta o'lcham",
+      "name": "Kitob \"Navigate B1\" (Coursebook and wordbook) Katta o'lchamda",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -3687,6 +3687,70 @@
       "price": 50000,
       "images": [
         "images/p239_1798027076115.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p240",
+      "desc": "",
+      "name": "kitob \"Navigate B1-pre-intermedite\" (Coursebook and wordbook) Katta o'lchamda",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p240_1798027969168.jpg",
+      "price": 50000,
+      "images": [
+        "images/p240_1798027969168.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p241",
+      "desc": "",
+      "name": "Kitob \"5-11 siniflar ona tili va adabiyotdan testlar\" (Nilufar Rasulova)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p241_1798029755476.jpg",
+      "price": 40000,
+      "images": [
+        "images/p241_1798029755476.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p242",
+      "desc": "",
+      "name": "Kitob \"Ona tili 2\" (Nilufar Erkaboyeva)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p242_1798030476176.jpg",
+      "price": 25000,
+      "images": [
+        "images/p242_1798030476176.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p243",
+      "desc": "",
+      "name": "Kitob \"Ona tili 3\" (Nilufar Erkabayeva)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p243_1798030854912.jpg",
+      "price": 25000,
+      "images": [
+        "images/p243_1798030854912.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
