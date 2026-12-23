@@ -3259,6 +3259,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p213",
+      "desc": "",
+      "name": "Kitob \"English world 6\" (Mary Bowen, Liz Hocking )",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p213_1798000803856.jpg",
+      "price": 15000,
+      "images": [
+        "images/p213_1798000803856.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p214",
+      "desc": "",
+      "name": "Kitob \"English world 6 \" (Nick Beare)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p214_1798001021907.jpg",
+      "price": 15000,
+      "images": [
+        "images/p214_1798001021907.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
