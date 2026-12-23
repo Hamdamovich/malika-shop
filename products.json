@@ -3755,6 +3755,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p244",
+      "desc": "",
+      "name": "Kitob \"Ona tili 4\" (Nilufar Erkaboyeva)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p244_1798031133571.jpg",
+      "price": 25000,
+      "images": [
+        "images/p244_1798031133571.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
