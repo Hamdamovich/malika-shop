@@ -3467,6 +3467,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p226",
+      "desc": "",
+      "name": "Kitob \"Navigate A1 \" (Coursebook)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p226_1798022000512.jpg",
+      "price": 18000,
+      "images": [
+        "images/p226_1798022000512.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p227",
+      "desc": "",
+      "name": "Kitob \"Navigate A1\" (Wordbook)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p227_1798022877090.jpg",
+      "price": 18000,
+      "images": [
+        "images/p227_1798022877090.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
