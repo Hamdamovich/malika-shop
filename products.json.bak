@@ -3419,6 +3419,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p223",
+      "desc": "",
+      "name": "Kitob \"Family and friends 2\" (Class and word book) Katta varianta",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p223_1798014614275.jpg",
+      "price": 50000,
+      "images": [
+        "images/p223_1798014614275.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
