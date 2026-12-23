@@ -3663,7 +3663,7 @@
     {
       "id": "p238",
       "desc": "",
-      "name": "Kitob \"Navigate A1\" (Coursebook and Wordbook) Katta o'lcham",
+      "name": "Kitob \"Navigate A1\" (Coursebook and Wordbook) Katta o'lchamda",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -3671,6 +3671,22 @@
       "price": 50000,
       "images": [
         "images/p238_1798026639721.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p239",
+      "desc": "",
+      "name": "Kitob \"Navigate B1\" (Coursebook and wordbook) Katta o'lcham",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p239_1798027076115.jpg",
+      "price": 50000,
+      "images": [
+        "images/p239_1798027076115.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
