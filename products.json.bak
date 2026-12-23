@@ -3547,6 +3547,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p231",
+      "desc": "",
+      "name": "Kitob \"Navigate B1\" (Coursebook)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p231_1798024220153.jpg",
+      "price": 18000,
+      "images": [
+        "images/p231_1798024220153.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
