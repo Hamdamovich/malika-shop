@@ -3999,7 +3999,7 @@
     {
       "id": "p259",
       "desc": "",
-      "name": "kitob \"Headway Beginner\" (Liz,John, Jo McCaul)",
+      "name": "kitob \"Headway Beginner Student's book\" (Liz,John, Jo McCaul)",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -4007,6 +4007,22 @@
       "price": 18000,
       "images": [
         "images/p259_1798092878514.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p260",
+      "desc": "",
+      "name": "Kitob \"Headway beginner word book\" (Liz, John Soars,Jo McCaul)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p260_1798093262143.jpg",
+      "price": 18000,
+      "images": [
+        "images/p260_1798093262143.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
