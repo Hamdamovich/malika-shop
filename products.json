@@ -4139,6 +4139,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p268",
+      "desc": "",
+      "name": "Kitob \"Solutions pre-intermediate\" (Student's book)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p268_1798098704392.jpg",
+      "price": 18000,
+      "images": [
+        "images/p268_1798098704392.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p269",
+      "desc": "",
+      "name": "Kitob \"Solutions pre-intermediate\" (Word book)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p269_1798098930424.jpg",
+      "price": 18000,
+      "images": [
+        "images/p269_1798098930424.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
