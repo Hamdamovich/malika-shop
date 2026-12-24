@@ -4091,6 +4091,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p265",
+      "desc": "",
+      "name": "Kitob \"Headway Advanced student's book\" (Liz, John Soars,Paul hancock)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p265_1798095271410.jpg",
+      "price": 20000,
+      "images": [
+        "images/p265_1798095271410.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p266",
+      "desc": "",
+      "name": "Kitob \"Tactics for listening\" (Jack C.Richards)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p266_1798095797673.jpg",
+      "price": 18000,
+      "images": [
+        "images/p266_1798095797673.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
