@@ -3931,6 +3931,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p255",
+      "desc": "",
+      "name": "Kitob \"Reading challenge 2\" (Casey Malarcher ,Andrea Janzen)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p255_1798091930007.jpg",
+      "price": 18000,
+      "images": [
+        "images/p255_1798091930007.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
