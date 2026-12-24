@@ -3947,6 +3947,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p256",
+      "desc": "",
+      "name": "Kitob \"Reading Challenge 2\" (Casey Malarcher, Andre Janzen)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p256_1798092302196.jpg",
+      "price": 18000,
+      "images": [
+        "images/p256_1798092302196.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p257",
+      "desc": "",
+      "name": "Kitob \"Reading challenge 3\" (Casey Malarcher, Andrea Janzen)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p257_1798092491541.jpg",
+      "price": 18000,
+      "images": [
+        "images/p257_1798092491541.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
