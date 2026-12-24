@@ -3979,6 +3979,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p258",
+      "desc": "",
+      "name": "Kitob \"Tactics for listening\" (Jack C.Ricchards)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p258_1798092658062.jpg",
+      "price": 18000,
+      "images": [
+        "images/p258_1798092658062.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
