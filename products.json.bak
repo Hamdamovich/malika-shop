@@ -4203,6 +4203,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p272",
+      "desc": "",
+      "name": "Kitob \"Solutions elementary\" (Student's and word book) Katta o'lchamda",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p272_1798101137167.jpg",
+      "price": 50000,
+      "images": [
+        "images/p272_1798101137167.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
