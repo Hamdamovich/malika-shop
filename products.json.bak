@@ -4027,6 +4027,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p261",
+      "desc": "",
+      "name": "Kitob \"Headway Elementary wordbook\" (Liz,John Soars,Jo McCaul)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p261_1798094098250.jpg",
+      "price": 18000,
+      "images": [
+        "images/p261_1798094098250.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p262",
+      "desc": "",
+      "name": "Kitob \"Headway Pre-intermediate wordbook\" (Liz,John Soars,Jo McCaul)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p262_1798094383043.jpg",
+      "price": 18000,
+      "images": [
+        "images/p262_1798094383043.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
