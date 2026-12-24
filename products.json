@@ -4331,6 +4331,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p280",
+      "desc": "",
+      "name": "Kitob \"Dictionary lug'at\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p280_1798117494302.jpg",
+      "price": 70000,
+      "images": [
+        "images/p280_1798117494302.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
