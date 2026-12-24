@@ -4187,6 +4187,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p271",
+      "desc": "",
+      "name": "Kitob \"Solutions upper-intermedia\" (Student's book) Katta o'lchamda",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p271_1798100439272.jpg",
+      "price": 50000,
+      "images": [
+        "images/p271_1798100439272.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
