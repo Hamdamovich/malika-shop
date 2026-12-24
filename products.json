@@ -4271,7 +4271,7 @@
     {
       "id": "p276",
       "desc": "",
-      "name": "Kitob \"Multilevel mock 2 achiever\" (Gulcchexra Raximova,Akmal Karimova)",
+      "name": "Kitob \"Multilevel mock 2 achiever C1\" (Gulcchexra Raximova,Akmal Karimova)",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -4279,6 +4279,54 @@
       "price": 60000,
       "images": [
         "images/p276_1798103826621.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p277",
+      "desc": "",
+      "name": "Kitob \"Multilevel top mock\" (B2-C1)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p277_1798104284482.jpg",
+      "price": 50000,
+      "images": [
+        "images/p277_1798104284482.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p278",
+      "desc": "",
+      "name": "Kitob \"Multilevel foundation marathon\" (Ganisher Choroyev,Baxtiyor Dominjonov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p278_1798110138913.jpg",
+      "price": 65000,
+      "images": [
+        "images/p278_1798110138913.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p279",
+      "desc": "",
+      "name": "Kitob \"First ladies\" (Marie Benedict,Victoria Chiristopher Murray)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p279_1798117256381.jpg",
+      "price": 70000,
+      "images": [
+        "images/p279_1798117256381.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
