@@ -4171,6 +4171,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p270",
+      "desc": "",
+      "name": "Kitob\"Solutions Elementary\" (Student's book)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p270_1798099337002.jpg",
+      "price": 18000,
+      "images": [
+        "images/p270_1798099337002.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
