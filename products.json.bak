@@ -3883,6 +3883,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p252",
+      "desc": "",
+      "name": "Kitob \"O'zbek tilining imlo lug'ati\" (19000 dan ortiq so'z)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p252_1798090354234.jpg",
+      "price": 25000,
+      "images": [
+        "images/p252_1798090354234.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p253",
+      "desc": "",
+      "name": "Kitob \"Дунё сиёсат жамият 16\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p253_1798091297907.jpg",
+      "price": 15000,
+      "images": [
+        "images/p253_1798091297907.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
