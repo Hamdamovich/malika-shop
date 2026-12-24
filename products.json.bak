@@ -4191,7 +4191,7 @@
     {
       "id": "p271",
       "desc": "",
-      "name": "Kitob \"Solutions upper-intermedia\" (Student's book) Katta o'lchamda",
+      "name": "Kitob \"Solutions upper-intermedia\" (Student's and word book) Katta o'lchamda",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -4215,6 +4215,22 @@
       "price": 50000,
       "images": [
         "images/p272_1798101137167.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p273",
+      "desc": "",
+      "name": "Kitob \"Solutions intermediate\" (Student's and word book) Katta o'lchamda",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p273_1798101596414.jpg",
+      "price": 50000,
+      "images": [
+        "images/p273_1798101596414.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
