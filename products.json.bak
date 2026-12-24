@@ -4123,6 +4123,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p267",
+      "desc": "",
+      "name": "Kitob \"Go-up starter\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p267_1798096085769.jpg",
+      "price": 10000,
+      "images": [
+        "images/p267_1798096085769.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
