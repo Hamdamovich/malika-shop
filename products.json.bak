@@ -3771,6 +3771,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p245",
+      "desc": "",
+      "name": "Kitob \"Diktantlar to'plami\" (Maktab o'quvchilari uchun qo'lanma )",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p245_1798031600391.jpg",
+      "price": 35000,
+      "images": [
+        "images/p245_1798031600391.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p246",
+      "desc": "",
+      "name": "Kitob \"Ona tili\" (Orzigul Narziboyeva)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p246_1798032147097.jpg",
+      "price": 18000,
+      "images": [
+        "images/p246_1798032147097.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p247",
+      "desc": "",
+      "name": "Kitob \"Cборник диктантов 5-9 класс\" (Кузнецов,А)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p247_1798085568626.jpg",
+      "price": 30000,
+      "images": [
+        "images/p247_1798085568626.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
