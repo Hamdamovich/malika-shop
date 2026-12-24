@@ -3867,6 +3867,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p251",
+      "desc": "",
+      "name": "Kitob \"Matematikadan qo'shimcha masala,mashq va misollar\" 4-2  siniflar",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p251_1798086751381.jpg",
+      "price": 15000,
+      "images": [
+        "images/p251_1798086751381.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
