@@ -3819,6 +3819,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p248",
+      "desc": "",
+      "name": "Kitob \"Diktantlar to'plami 5-9 siniflar uchun\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p248_1798085769670.jpg",
+      "price": 30000,
+      "images": [
+        "images/p248_1798085769670.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p249",
+      "desc": "",
+      "name": "Kitob \"Matematikadan qo'shimcha masala,mashq va misolar\" (2-4 sinif)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p249_1798085994467.jpg",
+      "price": 25000,
+      "images": [
+        "images/p249_1798085994467.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p250",
+      "desc": "",
+      "name": "Kitob \"O'zbek tilidan ma'ruzalar toplaqmi\" (Nargiza Erkaboyeva, Xolida Abdusattopov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p250_1798086473969.jpg",
+      "price": 50000,
+      "images": [
+        "images/p250_1798086473969.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
