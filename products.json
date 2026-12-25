@@ -4555,6 +4555,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p294",
+      "desc": "",
+      "name": "Kitob \"Литература\" (Т.Т.Кельдиев)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p294_1798177897057.jpg",
+      "price": 40000,
+      "images": [
+        "images/p294_1798177897057.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
