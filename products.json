@@ -4379,6 +4379,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p283",
+      "desc": "",
+      "name": "Kitob \"Ingilizcha-Uzbekcha-Ruscha so'zlshgich\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p283_1798172936370.jpg",
+      "price": 30000,
+      "images": [
+        "images/p283_1798172936370.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p284",
+      "desc": "",
+      "name": "Kitob \"Keling Kareyscha va Xitoycha so'zlashamiz\" ()",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p284_1798174447674.jpg",
+      "price": 30000,
+      "images": [
+        "images/p284_1798174447674.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
