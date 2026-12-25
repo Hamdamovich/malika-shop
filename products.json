@@ -4475,6 +4475,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p289",
+      "desc": "",
+      "name": "Kitob \"Nemischa-O'zbekcha,O'zbekcha-Nemischa lug'at\" (Yusuf Ismoilov,Shavkat Karimov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p289_1798176187925.jpg",
+      "price": 50000,
+      "images": [
+        "images/p289_1798176187925.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
