@@ -4603,6 +4603,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p297",
+      "desc": "",
+      "name": "Kitob \"Русский язык и литература\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p297_1798179209358.jpg",
+      "price": 25000,
+      "images": [
+        "images/p297_1798179209358.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
