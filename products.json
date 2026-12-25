@@ -4399,7 +4399,7 @@
     {
       "id": "p284",
       "desc": "",
-      "name": "Kitob \"Keling Kareyscha va Xitoycha so'zlashamiz\" ()",
+      "name": "Kitob \"Keling Kareyscha va Xitoycha so'zlashamiz\" (Faxriddin Rahmatov)",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -4407,6 +4407,22 @@
       "price": 30000,
       "images": [
         "images/p284_1798174447674.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p285",
+      "desc": "",
+      "name": "Kitob \"Koreyscha-O'zbekcha lug'at\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p285_1798174677350.jpg",
+      "price": 45000,
+      "images": [
+        "images/p285_1798174677350.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
