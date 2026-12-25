@@ -4649,7 +4649,7 @@
         "images/p299_1798180242145.jpg"
       ],
       "category": "c1794831359486",
-      "available": true,
+      "available": false,
       "old_price": 0
     },
     {
@@ -4663,6 +4663,22 @@
       "price": 56000,
       "images": [
         "images/p300_1798186890107.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p301",
+      "desc": "",
+      "name": "Kitob \"Орфографический словарь\" (Л.В.Рахимова)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p301_1798188097085.jpg",
+      "price": 30000,
+      "images": [
+        "images/p301_1798188097085.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
