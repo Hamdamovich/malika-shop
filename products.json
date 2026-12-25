@@ -4539,6 +4539,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p293",
+      "desc": "",
+      "name": "Kitob \"Ingliz tili grammatikasi\" (Muhammad Gappopov, Robiya Qosimova)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p293_1798177418531.jpg",
+      "price": 35000,
+      "images": [
+        "images/p293_1798177418531.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
