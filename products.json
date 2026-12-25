@@ -4651,6 +4651,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p300",
+      "desc": "",
+      "name": "Kitob \"Записки охотника\" (Иван Туртенев)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p300_1798186890107.jpg",
+      "price": 56000,
+      "images": [
+        "images/p300_1798186890107.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
