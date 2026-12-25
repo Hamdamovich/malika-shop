@@ -4649,7 +4649,7 @@
         "images/p299_1798180242145.jpg"
       ],
       "category": "c1794831359486",
-      "available": false,
+      "available": true,
       "old_price": 0
     },
     {
@@ -4695,6 +4695,22 @@
       "price": 70000,
       "images": [
         "images/p302_1798188495258.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p303",
+      "desc": "",
+      "name": "Kitob \"Bolalar uchun ingliz tili\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p303_1798188674337.jpg",
+      "price": 70000,
+      "images": [
+        "images/p303_1798188674337.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
