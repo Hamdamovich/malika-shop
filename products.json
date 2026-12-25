@@ -4587,6 +4587,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p296",
+      "desc": "",
+      "name": "Kitob \"Рус тили\" (М.Н.Аникина)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p296_1798178919948.jpg",
+      "price": 32000,
+      "images": [
+        "images/p296_1798178919948.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
