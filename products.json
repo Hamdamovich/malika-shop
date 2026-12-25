@@ -4571,6 +4571,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p295",
+      "desc": "",
+      "name": "Kitob \"Rus tili gramatikasi\" (L.V.Usachova)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p295_1798178712747.jpg",
+      "price": 22000,
+      "images": [
+        "images/p295_1798178712747.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
