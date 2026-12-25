@@ -4779,6 +4779,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p308",
+      "desc": "",
+      "name": "Kitob \"Multilevel master writing\" (Yusuf Mirjonov, Jaloliddin Qutimov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p308_1798192836113.jpg",
+      "price": 65000,
+      "images": [
+        "images/p308_1798192836113.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p309",
+      "desc": "",
+      "name": "Kitob \"Multilevel master speaking\" (Y.Mirjonov, J.Qutimov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p309_1798193018849.jpg",
+      "price": 50000,
+      "images": [
+        "images/p309_1798193018849.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
