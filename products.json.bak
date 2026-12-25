@@ -4683,6 +4683,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p302",
+      "desc": "",
+      "name": "Kitob \"Английский язык для детей\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p302_1798188495258.jpg",
+      "price": 70000,
+      "images": [
+        "images/p302_1798188495258.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
