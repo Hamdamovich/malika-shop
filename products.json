@@ -4427,6 +4427,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p286",
+      "desc": "",
+      "name": "Kitob \"Koreyscha-O'zbekcha, O'zbekcha-Koreyscha lug'at\" (G'anisher Matsayev)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p286_1798175154127.jpg",
+      "price": 50000,
+      "images": [
+        "images/p286_1798175154127.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
