@@ -4491,6 +4491,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p290",
+      "desc": "",
+      "name": "Kitob \"Deutsche grammatik in Übungen\" (S.Saidow)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p290_1798176509131.jpg",
+      "price": 22000,
+      "images": [
+        "images/p290_1798176509131.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
