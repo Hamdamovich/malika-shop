@@ -4619,6 +4619,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p298",
+      "desc": "",
+      "name": "Kitob \"Англо-русский визуальный словарь\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p298_1798179465406.jpg",
+      "price": 18000,
+      "images": [
+        "images/p298_1798179465406.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p299",
+      "desc": "",
+      "name": "Kitob \"Учебное пособие  по Английскаму языку\" (Н.А.Бонк, Н.А.Лукьянова, Л.Г.Памухина)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p299_1798180242145.jpg",
+      "price": 50000,
+      "images": [
+        "images/p299_1798180242145.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
