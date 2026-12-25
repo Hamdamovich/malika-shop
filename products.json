@@ -4443,6 +4443,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p287",
+      "desc": "",
+      "name": "Kitob \"Koreyscha-O'zbekcha lug'at\" (Rasul Sherov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p287_1798175456023.jpg",
+      "price": 50000,
+      "images": [
+        "images/p287_1798175456023.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
