@@ -4715,6 +4715,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p304",
+      "desc": "",
+      "name": "Kitob \"Shaytonvachchaning nayranglari 1,2,3,4,5\" (Erkin Malik)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p304_1798190278904.jpg",
+      "price": 185000,
+      "images": [
+        "images/p304_1798190278904.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p305",
+      "desc": "",
+      "name": "Kitob \"Multilevel master foundation\" (Yusuf Mirjonov,Jaloliddin Qutimov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p305_1798190871554.jpg",
+      "price": 60000,
+      "images": [
+        "images/p305_1798190871554.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p306",
+      "desc": "",
+      "name": "Kitob \"Multilevel master mock tests\" (Yusuf Mirjonov ,Jaloliddin Qutimov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p306_1798191127534.jpg",
+      "price": 50000,
+      "images": [
+        "images/p306_1798191127534.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
