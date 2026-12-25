@@ -4347,6 +4347,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p281",
+      "desc": "",
+      "name": "Kitob \"Proficiency 18000 lug'at\" (Hasan Abdullayev,Husan Abdullayev)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p281_1798171244798.jpg",
+      "price": 45000,
+      "images": [
+        "images/p281_1798171244798.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
