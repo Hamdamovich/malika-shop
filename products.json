@@ -4363,6 +4363,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p282",
+      "desc": "",
+      "name": "Kitob \"Ingliz tili\" (N.A.Bonk, G.A.Kotiy, N.A.Lukyanova)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p282_1798171723876.jpg",
+      "price": 40000,
+      "images": [
+        "images/p282_1798171723876.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
