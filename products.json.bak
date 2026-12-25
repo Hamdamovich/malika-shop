@@ -4763,6 +4763,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p307",
+      "desc": "",
+      "name": "Kitob \"Multilevel master reading\" (Yusuf Mirjonov, Jaloliddin Qutimov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p307_1798191977580.jpg",
+      "price": 60000,
+      "images": [
+        "images/p307_1798191977580.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
