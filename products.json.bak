@@ -4459,6 +4459,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p288",
+      "desc": "",
+      "name": "Kitob \"Nemischa-O'zbekcha lug'at\" (Zamirjon Butayev,Yusuf Ismoilov,Shavkat Karimov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p288_1798175902989.jpg",
+      "price": 40000,
+      "images": [
+        "images/p288_1798175902989.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
