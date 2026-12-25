@@ -4507,6 +4507,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p291",
+      "desc": "",
+      "name": "Kitob \"Грамматика сборник упражний\" (Ю.Б.Голицынский)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p291_1798176878712.jpg",
+      "price": 25000,
+      "images": [
+        "images/p291_1798176878712.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p292",
+      "desc": "",
+      "name": "Kitob \"Ingliz tili grammatikasidan\" (Fotima Boysariyeva)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p292_1798177101376.jpg",
+      "price": 25000,
+      "images": [
+        "images/p292_1798177101376.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
