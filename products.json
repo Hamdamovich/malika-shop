@@ -5083,6 +5083,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p327",
+      "desc": "",
+      "name": "Kitob \"Grammarway 2\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p327_1798277786954.jpg",
+      "price": 10000,
+      "images": [
+        "images/p327_1798277786954.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p328",
+      "desc": "",
+      "name": "Kitob \"Grammarway 3\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p328_1798277916520.jpg",
+      "price": 10000,
+      "images": [
+        "images/p328_1798277916520.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p329",
+      "desc": "",
+      "name": "Kitob \"Grammarway 4\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p329_1798278067291.jpg",
+      "price": 8000,
+      "images": [
+        "images/p329_1798278067291.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 10000
     }
   ]
 }
