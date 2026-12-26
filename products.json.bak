@@ -5051,6 +5051,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p325",
+      "desc": "",
+      "name": "Kitob \"Reading 1\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p325_1798277088885.jpg",
+      "price": 25000,
+      "images": [
+        "images/p325_1798277088885.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p326",
+      "desc": "",
+      "name": "Kitob \"Grammarway 1\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p326_1798277229312.jpg",
+      "price": 18000,
+      "images": [
+        "images/p326_1798277229312.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
