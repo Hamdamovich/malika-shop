@@ -5035,6 +5035,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p324",
+      "desc": "",
+      "name": "Kitob \"Els english through reading\" (Nesibe Sevgi Ǒndeș)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p324_1798276531743.jpg",
+      "price": 20000,
+      "images": [
+        "images/p324_1798276531743.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
