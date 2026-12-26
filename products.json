@@ -4875,6 +4875,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p314",
+      "desc": "",
+      "name": "Kitob \"Basic ielits\" (Reading)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p314_1798267984294.jpg",
+      "price": 18000,
+      "images": [
+        "images/p314_1798267984294.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
