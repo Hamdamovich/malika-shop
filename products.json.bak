@@ -4911,7 +4911,7 @@
     {
       "id": "p316",
       "desc": "",
-      "name": "Kitob \"Destination B1\" (Malcolm Mann, Steve Taylare Know)",
+      "name": "Kitob \"Destination B1\" (Malcolm Mann, Steve Taylare Knowles)",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -4919,6 +4919,22 @@
       "price": 12000,
       "images": [
         "images/p316_1798270715719.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p317",
+      "desc": "",
+      "name": "Kitob \"Destination B2\" (Malcolm Mann, Steve Taylore Knowles)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p317_1798271008078.jpg",
+      "price": 12000,
+      "images": [
+        "images/p317_1798271008078.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
