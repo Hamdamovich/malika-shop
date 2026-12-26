@@ -4843,6 +4843,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p312",
+      "desc": "",
+      "name": "Kitob \"Multilevel master mock tests 3\" (Yusuf Mirjonov,Jaloliddin Qutimov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p312_1798260002929.jpg",
+      "price": 50000,
+      "images": [
+        "images/p312_1798260002929.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
