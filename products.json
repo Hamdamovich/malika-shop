@@ -5131,6 +5131,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 10000
+    },
+    {
+      "id": "p330",
+      "desc": "",
+      "name": "Kitob \"Ўзбеклар\" (Ўткир Ҳошимов)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p330_1798432139420.jpg",
+      "price": 25000,
+      "images": [
+        "images/p330_1798432139420.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p331",
+      "desc": "",
+      "name": "Kitob \"Репка\" (Русская народная скадка)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p331_1798434964794.jpg",
+      "price": 30000,
+      "images": [
+        "images/p331_1798434964794.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
