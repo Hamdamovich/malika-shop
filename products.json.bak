@@ -5707,6 +5707,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p366",
+      "desc": "",
+      "name": "Kitob \"Ona tili shedevr testlar 3\" (Davron Akbar) orginal",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p366_1798453139816.jpg",
+      "price": 37000,
+      "images": [
+        "images/p366_1798453139816.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p367",
+      "desc": "",
+      "name": "Kitob \"Ona tili va adabiyot miliy sertifikat teslari\" (M.Haydarov, M.Haydarova) orginal",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p367_1798453562107.jpg",
+      "price": 45000,
+      "images": [
+        "images/p367_1798453562107.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p368",
+      "desc": "",
+      "name": "Kitob \"Ona tili yangi testlar 1-qism\" (Shohruh Po'latov) orginal",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p368_1798454060555.jpg",
+      "price": 30000,
+      "images": [
+        "images/p368_1798454060555.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
