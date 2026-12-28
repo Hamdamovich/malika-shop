@@ -5803,6 +5803,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 45000
+    },
+    {
+      "id": "p372",
+      "desc": "",
+      "name": "Kitob \"Imtihon testlari\" (Majburiy fanlar uchun)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p372_1798459546926.jpg",
+      "price": 35000,
+      "images": [
+        "images/p372_1798459546926.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
