@@ -5211,6 +5211,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p335",
+      "desc": "",
+      "name": "Kitob \"My first grammar 1\" (Student book and Word book)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p335_1798438444002.jpg",
+      "price": 30000,
+      "images": [
+        "images/p335_1798438444002.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p336",
+      "desc": "",
+      "name": "Kitob \"My first grammar 2\" (Student book and word book)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p336_1798438940942.jpg",
+      "price": 30000,
+      "images": [
+        "images/p336_1798438940942.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
