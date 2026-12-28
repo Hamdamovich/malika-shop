@@ -5499,6 +5499,70 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p353",
+      "desc": "",
+      "name": "Kitob \"Reading starter 2\" (John Thomes)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p353_1798447581300.jpg",
+      "price": 18000,
+      "images": [
+        "images/p353_1798447581300.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p354",
+      "desc": "",
+      "name": "Kitob \"Reding starter 3\" (John Thomes)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p354_1798447986188.jpg",
+      "price": 18000,
+      "images": [
+        "images/p354_1798447986188.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p355",
+      "desc": "",
+      "name": "Kitob \"IELTS\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p355_1798448186988.jpg",
+      "price": 17000,
+      "images": [
+        "images/p355_1798448186988.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p356",
+      "desc": "",
+      "name": "Kitob \"5000 words in a month\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p356_1798448378270.jpg",
+      "price": 17000,
+      "images": [
+        "images/p356_1798448378270.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
