@@ -5387,6 +5387,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p346",
+      "desc": "",
+      "name": "Kitob \"IELTS 12\" (CAMBRIDGE)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p346_1798442994436.jpg",
+      "price": 10000,
+      "images": [
+        "images/p346_1798442994436.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
