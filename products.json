@@ -5755,6 +5755,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p369",
+      "desc": "",
+      "name": "Kitob \"Ona tili yangi teslari 2- qism\" (Shohruh Polatova) orginal",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p369_1798458153756.jpg",
+      "price": 35000,
+      "images": [
+        "images/p369_1798458153756.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p370",
+      "desc": "",
+      "name": "Kitob \"Ona tiili yangi teslar 3-qism \" (Shohruh Po'latov) orginal",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p370_1798458665175.jpg",
+      "price": 25000,
+      "images": [
+        "images/p370_1798458665175.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
