@@ -5163,6 +5163,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p332",
+      "desc": "",
+      "name": "Kitob \"Kолобок\" (Русская народная сказка)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p332_1798435466451.jpg",
+      "price": 30000,
+      "images": [
+        "images/p332_1798435466451.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
