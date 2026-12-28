@@ -5691,6 +5691,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p365",
+      "desc": "",
+      "name": "Kitob \"Ona tili shedevr testlar 2\" (Davron Akbar ) orginal",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p365_1798452682726.jpg",
+      "price": 37000,
+      "images": [
+        "images/p365_1798452682726.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
