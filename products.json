@@ -5371,6 +5371,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p345",
+      "desc": "",
+      "name": "Kitob \"IELTS 10\" (CAMBRIDGE)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p345_1798442823954.jpg",
+      "price": 10000,
+      "images": [
+        "images/p345_1798442823954.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
