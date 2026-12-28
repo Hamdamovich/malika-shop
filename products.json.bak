@@ -5179,6 +5179,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p333",
+      "desc": "",
+      "name": "Kitob \"Курочка ряба\" (Русская народная сказка)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p333_1798437984152.jpg",
+      "price": 30000,
+      "images": [
+        "images/p333_1798437984152.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
