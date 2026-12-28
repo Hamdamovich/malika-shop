@@ -5787,6 +5787,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p371",
+      "desc": "",
+      "name": "Kitob \"Ona tili va adabiyot eksklyuziv testlar\" (Davron Akbar)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p371_1798459227281.jpg",
+      "price": 42000,
+      "images": [
+        "images/p371_1798459227281.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 45000
     }
   ]
 }
