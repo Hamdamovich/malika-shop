@@ -5867,6 +5867,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p376",
+      "desc": "",
+      "name": "Kitob \"Majburiy fanlar 33 ta variant\" (Mamadiyev Shohrux Hamidovich)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p376_1798461381795.jpg",
+      "price": 35000,
+      "images": [
+        "images/p376_1798461381795.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
