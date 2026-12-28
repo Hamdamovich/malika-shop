@@ -5819,6 +5819,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p373",
+      "desc": "",
+      "name": "Kitob \"Majburiy fanlar 30x30\" (Ibragimov Azamat)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p373_1798459990226.jpg",
+      "price": 30000,
+      "images": [
+        "images/p373_1798459990226.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p374",
+      "desc": "",
+      "name": "Kitob \"2023 variantlar ona tili adabiyot\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p374_1798460142077.jpg",
+      "price": 15000,
+      "images": [
+        "images/p374_1798460142077.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
