@@ -5307,6 +5307,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p341",
+      "desc": "",
+      "name": "Kitob \"IELTS 5\" (CAMBRIDGE)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p341_1798442062389.jpg",
+      "price": 10000,
+      "images": [
+        "images/p341_1798442062389.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p342",
+      "desc": "",
+      "name": "Kitob \"IELTS 6\" (CAMBRIDGE)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p342_1798442250297.jpg",
+      "price": 10000,
+      "images": [
+        "images/p342_1798442250297.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
