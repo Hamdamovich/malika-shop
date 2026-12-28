@@ -5563,6 +5563,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p357",
+      "desc": "",
+      "name": "Kitob \"Mindset for ielts starter\" (student's book)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p357_1798449450972.jpg",
+      "price": 18000,
+      "images": [
+        "images/p357_1798449450972.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p358",
+      "desc": "",
+      "name": "Kitob \"Mindset for ielts 2\" (student's book)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p358_1798449589430.jpg",
+      "price": 18000,
+      "images": [
+        "images/p358_1798449589430.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p359",
+      "desc": "",
+      "name": "Kitob \"Mindset for ielts 3\" (student's book)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p359_1798449718680.jpg",
+      "price": 18000,
+      "images": [
+        "images/p359_1798449718680.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
