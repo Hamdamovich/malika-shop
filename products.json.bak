@@ -6011,6 +6011,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p385",
+      "desc": "",
+      "name": "Kitob \"Matematika 2021 variantlar\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p385_1798607321671.jpg",
+      "price": 13000,
+      "images": [
+        "images/p385_1798607321671.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
