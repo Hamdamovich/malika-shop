@@ -6635,6 +6635,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 35000
+    },
+    {
+      "id": "p424",
+      "desc": "",
+      "name": "Kitob \"Biologiya zamonaviy 30 variant\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p424_1798633946047.jpg",
+      "price": 25000,
+      "images": [
+        "images/p424_1798633946047.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
