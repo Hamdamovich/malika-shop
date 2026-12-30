@@ -5979,6 +5979,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p383",
+      "desc": "",
+      "name": "Kitob \"Matematikadan masalalar to'plami \" (M.I.skanaviy)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p383_1798606715635.jpg",
+      "price": 40000,
+      "images": [
+        "images/p383_1798606715635.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p384",
+      "desc": "",
+      "name": "Kitob \"Matematika mavzulashtirilgan testlar to'plami\" (2-qisim)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p384_1798607085791.jpg",
+      "price": 10000,
+      "images": [
+        "images/p384_1798607085791.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
