@@ -6571,6 +6571,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 20000
+    },
+    {
+      "id": "p420",
+      "desc": "",
+      "name": "Kitob \"Bilogiya\" (Islombek Ro'zboyev)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p420_1798629328491.jpg",
+      "price": 30000,
+      "images": [
+        "images/p420_1798629328491.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
