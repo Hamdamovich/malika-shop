@@ -6363,6 +6363,70 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p407",
+      "desc": "",
+      "name": "Kitob \"Miliy sertifikat kimyo\" (Islom Rasulov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p407_1798617173866.jpg",
+      "price": 30000,
+      "images": [
+        "images/p407_1798617173866.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p408",
+      "desc": "",
+      "name": "Kitob \"Ingiliz tili test variantlari 1-qism\" (A'zamjon Ro'ziyev)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p408_1798619513681.jpg",
+      "price": 15000,
+      "images": [
+        "images/p408_1798619513681.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p409",
+      "desc": "",
+      "name": "Kitob\"Ingliz tili esklyuziv testlar\" (Jamshid Turaxonov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p409_1798620029353.jpg",
+      "price": 45000,
+      "images": [
+        "images/p409_1798620029353.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 55000
+    },
+    {
+      "id": "p410",
+      "desc": "",
+      "name": "Kitob \"Ingliz tili tests\" (Munisa Bobonazarova)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p410_1798620426603.jpg",
+      "price": 33000,
+      "images": [
+        "images/p410_1798620426603.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 35000
     }
   ]
 }
