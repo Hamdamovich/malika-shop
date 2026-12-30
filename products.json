@@ -6507,6 +6507,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p416",
+      "desc": "",
+      "name": "Kitob \"Русский язык и литература 2026 варианты\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p416_1798624200581.jpg",
+      "price": 20000,
+      "images": [
+        "images/p416_1798624200581.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
