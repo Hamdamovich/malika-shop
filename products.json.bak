@@ -6267,6 +6267,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p401",
+      "desc": "",
+      "name": "Kitob\"Organik kimyo\" (A.Abdusamatov, R.Mirzayev, R.Ziyayev)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p401_1798611848924.jpg",
+      "price": 15000,
+      "images": [
+        "images/p401_1798611848924.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p402",
+      "desc": "",
+      "name": "Kitob \"Kimyodan masala va mashiqlar yechish usullari\" (I.R.Asqarov, M.A.Odilova, K.G'.G'ofirov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p402_1798612119807.jpg",
+      "price": 30000,
+      "images": [
+        "images/p402_1798612119807.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
