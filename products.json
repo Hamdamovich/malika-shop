@@ -6523,6 +6523,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p417",
+      "desc": "",
+      "name": "Kitob \"Biologiya testlar toplami 5-6 sinif\" (Oybek Fayziyev, Sanotjon Jumayev)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p417_1798625066181.jpg",
+      "price": 27000,
+      "images": [
+        "images/p417_1798625066181.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p418",
+      "desc": "",
+      "name": "Kitob \"Biologiya 70 kun 70%\" (Kromov Dilshod)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p418_1798625377834.jpg",
+      "price": 20000,
+      "images": [
+        "images/p418_1798625377834.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 25000
+    },
+    {
+      "id": "p419",
+      "desc": "",
+      "name": "Kitob \"Biologiya va genetikadan masalalar\" (Baxtiyor Sheraliyev)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p419_1798626550059.jpg",
+      "price": 18000,
+      "images": [
+        "images/p419_1798626550059.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 20000
     }
   ]
 }
