@@ -6427,6 +6427,86 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 35000
+    },
+    {
+      "id": "p411",
+      "desc": "",
+      "name": "Kitob \"Ingliz tili 2019 DTM\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p411_1798620942545.jpg",
+      "price": 10000,
+      "images": [
+        "images/p411_1798620942545.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p412",
+      "desc": "",
+      "name": "Kitob \"Ingliz tili 2023 DTM\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p412_1798621082388.jpg",
+      "price": 10000,
+      "images": [
+        "images/p412_1798621082388.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p413",
+      "desc": "",
+      "name": "Kitob \"Ingliz tili 2024 variantlar\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p413_1798621291581.jpg",
+      "price": 15000,
+      "images": [
+        "images/p413_1798621291581.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p414",
+      "desc": "",
+      "name": "Kitob \"Русский язык и литература 2023 DTM\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p414_1798623391233.jpg",
+      "price": 22000,
+      "images": [
+        "images/p414_1798623391233.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p415",
+      "desc": "",
+      "name": "Kitob \"Русский язык и литература варианты 2025\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p415_1798623635576.jpg",
+      "price": 10000,
+      "images": [
+        "images/p415_1798623635576.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
