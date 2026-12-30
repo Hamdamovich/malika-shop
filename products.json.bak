@@ -6219,6 +6219,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p398",
+      "desc": "",
+      "name": "Kitob\"Kimyo 2023 DTM\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p398_1798609908167.jpg",
+      "price": 10000,
+      "images": [
+        "images/p398_1798609908167.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p399",
+      "desc": "",
+      "name": "Kitob \"Kimyo 2025 variantlar\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p399_1798610080704.jpg",
+      "price": 20000,
+      "images": [
+        "images/p399_1798610080704.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p400",
+      "desc": "",
+      "name": "Kitob \"Matematika 2025 variantlar\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p400_1798610202204.jpg",
+      "price": 20000,
+      "images": [
+        "images/p400_1798610202204.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
