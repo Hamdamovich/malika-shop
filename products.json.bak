@@ -6027,6 +6027,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p386",
+      "desc": "",
+      "name": "Kitob \"Matematika 2021 DTM\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p386_1798607568124.jpg",
+      "price": 10000,
+      "images": [
+        "images/p386_1798607568124.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p387",
+      "desc": "",
+      "name": "Kitob \"Matematika 2023 variantlar\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p387_1798607743591.jpg",
+      "price": 22000,
+      "images": [
+        "images/p387_1798607743591.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
