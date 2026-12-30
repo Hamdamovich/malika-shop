@@ -5899,6 +5899,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p378",
+      "desc": "",
+      "name": "Kitob \"Matematika milliy sertifikat\" (Adhamjon Mahmudov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p378_1798605346896.jpg",
+      "price": 27000,
+      "images": [
+        "images/p378_1798605346896.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p379",
+      "desc": "",
+      "name": "Kitob \"Matematika mantiqiy matematika\" (Aliy Saydullaev)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p379_1798605555811.jpg",
+      "price": 22000,
+      "images": [
+        "images/p379_1798605555811.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
