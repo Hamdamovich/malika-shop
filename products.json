@@ -6107,6 +6107,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p391",
+      "desc": "",
+      "name": "Kitob \"Biologiya 2023 DTM\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p391_1798608548869.jpg",
+      "price": 10000,
+      "images": [
+        "images/p391_1798608548869.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p392",
+      "desc": "",
+      "name": "Kitob \"Biologiya 2024 variant\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p392_1798608662789.jpg",
+      "price": 10000,
+      "images": [
+        "images/p392_1798608662789.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p393",
+      "desc": "",
+      "name": "Kitob \"Biyologiya 2025 variantlar\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p393_1798608845846.jpg",
+      "price": 20000,
+      "images": [
+        "images/p393_1798608845846.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
