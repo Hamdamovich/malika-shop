@@ -6187,6 +6187,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p396",
+      "desc": "",
+      "name": "Kitob \"Kimyo 2021 DTM\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p396_1798609582354.jpg",
+      "price": 10000,
+      "images": [
+        "images/p396_1798609582354.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p397",
+      "desc": "",
+      "name": "Kitob \"Kimyo 2022 DTM\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p397_1798609711433.jpg",
+      "price": 10000,
+      "images": [
+        "images/p397_1798609711433.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
