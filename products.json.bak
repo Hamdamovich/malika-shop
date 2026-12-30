@@ -6331,6 +6331,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p405",
+      "desc": "",
+      "name": "Kitob \"Anorganik kimyo\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p405_1798615083553.jpg",
+      "price": 15000,
+      "images": [
+        "images/p405_1798615083553.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p406",
+      "desc": "",
+      "name": "Kitob  \"Anorganik kimyo\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p406_1798616922831.jpg",
+      "price": 35000,
+      "images": [
+        "images/p406_1798616922831.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
