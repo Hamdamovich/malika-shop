@@ -5963,6 +5963,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p382",
+      "desc": "",
+      "name": "Kitob \"Matematika 2-qisim\" (M.Usmanov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p382_1798606476073.jpg",
+      "price": 27000,
+      "images": [
+        "images/p382_1798606476073.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
