@@ -6143,7 +6143,7 @@
     {
       "id": "p393",
       "desc": "",
-      "name": "Kitob \"Biyologiya 2025 variantlar\"",
+      "name": "Kitob \"Biologiya 2025 variantlar\"",
       "unit": "dona",
       "color": "#EEF2F7",
       "emoji": "📦",
@@ -6295,6 +6295,22 @@
       "price": 30000,
       "images": [
         "images/p402_1798612119807.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p403",
+      "desc": "",
+      "name": "Kitob \"Kimyo\" (S.Masharipov, I.Tirkashev)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p403_1798613214974.jpg",
+      "price": 20000,
+      "images": [
+        "images/p403_1798613214974.jpg"
       ],
       "category": "c1794831359486",
       "available": true,
