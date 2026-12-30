@@ -6059,6 +6059,54 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p388",
+      "desc": "",
+      "name": "Kitob \"Biologiya 2019 DTM\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p388_1798608103896.jpg",
+      "price": 10000,
+      "images": [
+        "images/p388_1798608103896.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p389",
+      "desc": "",
+      "name": "Kitob \"Biologiya 2021 DTM\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p389_1798608241155.jpg",
+      "price": 10000,
+      "images": [
+        "images/p389_1798608241155.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p390",
+      "desc": "",
+      "name": "Kitob \"Biologiya 2022 DTM\"",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p390_1798608348610.jpg",
+      "price": 10000,
+      "images": [
+        "images/p390_1798608348610.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
