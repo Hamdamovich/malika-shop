@@ -5931,6 +5931,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p380",
+      "desc": "",
+      "name": "Kitob \"Matematika yangi testlar to'plami\" (Ilyos Alibekov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p380_1798605921075.jpg",
+      "price": 27000,
+      "images": [
+        "images/p380_1798605921075.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p381",
+      "desc": "",
+      "name": "Kitob \"Matematika 1-qisim\" (M.Usmanov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p381_1798606284942.jpg",
+      "price": 40000,
+      "images": [
+        "images/p381_1798606284942.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
