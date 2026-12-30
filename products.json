@@ -6603,6 +6603,38 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p422",
+      "desc": "",
+      "name": "Kitob \"Biologiya teslar to'plami 7 (2-qisim)\" (Sh.Raxmonov)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p422_1798633436803.jpg",
+      "price": 18000,
+      "images": [
+        "images/p422_1798633436803.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
+    },
+    {
+      "id": "p423",
+      "desc": "",
+      "name": "Kitob \"Biologiya teslar to'plami 11-sinif\" (Oybek Fayziyev)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p423_1798633655713.jpg",
+      "price": 33000,
+      "images": [
+        "images/p423_1798633655713.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 35000
     }
   ]
 }
