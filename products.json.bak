@@ -6315,6 +6315,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p404",
+      "desc": "",
+      "name": "Kitob \"Kimyo\" (G.P.Xomchenko, I.G.Xomchenko)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p404_1798614844470.jpg",
+      "price": 45000,
+      "images": [
+        "images/p404_1798614844470.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
