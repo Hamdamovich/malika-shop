@@ -5883,6 +5883,22 @@
       "category": "c1794831359486",
       "available": true,
       "old_price": 0
+    },
+    {
+      "id": "p377",
+      "desc": "",
+      "name": "Kitob \"Miliy sertifikat\" (Hamid Qurboyev, Nigora Ehsonova)",
+      "unit": "dona",
+      "color": "#EEF2F7",
+      "emoji": "📦",
+      "image": "images/p377_1798603627288.jpg",
+      "price": 30000,
+      "images": [
+        "images/p377_1798603627288.jpg"
+      ],
+      "category": "c1794831359486",
+      "available": true,
+      "old_price": 0
     }
   ]
 }
